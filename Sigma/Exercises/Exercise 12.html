@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color the Boxes</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .tray {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            height: 100vh;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="tray">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+        <div class="box">Box 5</div>
+    </div>
+
+    <script>
+
+        function getColor() {
+            let c1 = Math.floor(Math.random() * (255 - 0 + 1)) + 0;
+            let c2 = Math.floor(Math.random() * (255 - 0 + 1)) + 0;
+            let c3 = Math.floor(Math.random() * (255 - 0 + 1)) + 0;
+            return `rgb(${c1}, ${c2}, ${c3})`;
+        }
+
+        let arr = document.getElementsByClassName('box');
+        for (let i of arr) {
+            i.style.backgroundColor = getColor();
+            i.style.color = getColor();
+        }
+
+    </script>
+</body>
+
+</html>

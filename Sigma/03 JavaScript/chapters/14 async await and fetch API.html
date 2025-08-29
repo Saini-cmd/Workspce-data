@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async / await</title>
+</head>
+
+<body>
+
+    <script>
+
+        // Theory:
+        // This section demonstrates how functions can be written without using `async` and `await`.
+        // Without these keywords, we rely on using promises and `.then()` and `.catch()` methods to handle asynchronous code.
+        //
+        // The code below runs the promise-based `myfunc1()` without async/await, and it handles success and failure 
+        // with `.then()` for success and `.catch()` for failure.
+
+        console.log('A) Without Async and await');
+        console.log('A) Line 1');
+
+        function myfunc1() {
+            // This function returns a new Promise that simulates an async task using setTimeout.
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    console.log('A) Line 2');  // Line printed after 1.5 seconds delay.
+
+                    let num = Math.random();  // Random number to determine if the promise resolves or rejects.
+
+                    // If the random number is less than 0.5, resolve the promise with a success message.
+                    if (num < 0.5) resolve('A) Yes !! Number is small ' + num);
+                    // Otherwise, reject the promise with a failure message.
+                    else reject('A) No !! Number is not small ' + num);
+
+                }, 1500);  // Simulate async behavior with a delay of 1500ms.
+            });
+        }
+
+        // Call the function `myfunc1()`, and handle the resolved and rejected cases.
+        myfunc1()
+            .then((result) => {   // This block runs when the promise resolves successfully.
+                console.log('A) Line 3.1');
+                console.log(result);  // Log the resolved result of the promise.
+            })
+            .catch((err) => {  // This block runs when the promise is rejected.
+                console.log('A) Line 3.2');
+                console.log(err);  // Log the error message from the rejected promise.
+            });
+
+        console.log('A) Line 4');  // This will be printed immediately after the promise is triggered, 
+        // before the promise is resolved/rejected because the code above is asynchronous.
+
+        console.log(' ');  // Empty line for clarity in the output.
+
+
+
+
+
+
+
+
+        // Theory:
+        // In the following section, we demonstrate how `async` and `await` simplify asynchronous code.
+        // With `async/await`, we can write code that looks synchronous, making it easier to understand.
+        // Specifically, `await` pauses the execution of the function until the promise resolves.
+
+        // This function returns a promise just like `myfunc1()`, but this time we will handle it with `async/await`.
+        function myfunc2() {
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    console.log('B) Line 2 printed after waiting');  // Printed after 1.5 seconds delay.
+
+                    let num = Math.random();  // Random number to simulate success or failure.
+
+                    // This time, we'll always resolve the promise, either way.
+                    if (num < 0.5) resolve('B) Yes !! Number is small ' + num);
+                    else resolve('B) No !! Number is not small ' + num);
+
+                }, 1500);  // Simulating async behavior with a 1.5-second delay.
+            });
+        }
+
+        // `async` function is used here, making the function `main()` asynchronous.
+        // The `await` keyword will make the function pause and wait for the promise from `myfunc2()` to resolve.
+        async function main() {
+            console.log('B) With Async and await');
+            console.log('B) Line 1');
+            console.log('B) Waiting...');  // We know we're waiting for `myfunc2()` to finish.
+
+            // The execution pauses here until `myfunc2()` returns a resolved value.
+            let y = await myfunc2();
+            console.log(y);  // This will print the result of the promise from `myfunc2()`.
+
+            console.log('B) Line 3');  // Printed after the promise resolves.
+        }
+
+        // Call the main async function to run the code above.
+        main();
+
+        console.log(' ');  // Empty line for clarity in the output.
+
+
+
+
+
+
+
+
+        // Theory:
+        // This final part demonstrates how `async` can be used without a valid promise inside the function.
+        // Normally, `async` functions should return a promise, but if there is no promise explicitly returned,
+        // JavaScript will automatically wrap the result in a promise.
+
+        // This function simply adds two numbers and returns the result as a resolved promise automatically.
+        async function myfunc3() {
+            let a = 5;
+            let b = 3;
+            return a + b;  // This is automatically wrapped in a resolved promise.
+        }
+
+        // We can call this function, just like any other promise-based function.
+        myfunc3()
+            .then((ans) => { console.log('C) yes ' + ans); })  // Log the result (the sum of 5 + 3).
+            .catch((err) => { console.log('C) no, ' + err); });  // Log any error if it occurs (unlikely here).
+
+
+
+
+
+
+
+
+        // Theory:
+        // This demonstrates how to use `async` and `await` with the `fetch` API.
+        // The `fetch` API is used to make HTTP requests, and `await` ensures that the function pauses until 
+        // the response is received before continuing with the rest of the code.
+        // In this case, we're using `await` to handle fetching data from an API, and then parsing the JSON data.
+
+        // The `getData()` function is an `async` function that fetches data from the given URL and returns the parsed JSON.
+        async function getData(src) {
+            // `fetch()` is called to make a network request to the provided URL (src). It returns a Promise.
+            let data = await fetch(src);  // The execution pauses here until the fetch request is completed.
+
+            // Once the fetch request resolves, we call `.json()` on the response to parse it as JSON.
+            let info = await data.json();  // Again, execution pauses until the JSON is parsed.
+
+            // The function returns the parsed JSON data.
+            return info;
+        }
+
+        // Define the URL where we want to fetch data from. In this case, it's a placeholder API.
+        let url = 'https://jsonplaceholder.typicode.com/posts';
+
+        // The `show()` function is also asynchronous and uses `await` to call `getData()` and log the result.
+        async function show() {
+            // Call `getData()` and wait for it to return the fetched and parsed data.
+            let x = await getData(url);  // Execution pauses until the data is retrieved and parsed.
+
+            // Log the fetched and parsed data to the console.
+            console.log(x);  // This will display the posts data returned from the API.
+        }
+
+        // Finally, we call `show()` to execute the asynchronous function.
+        show();
+
+    </script>
+
+</body>
+
+</html>

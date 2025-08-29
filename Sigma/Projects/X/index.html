@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="flex relative h-screen bg-black text-white">
+
+    <div
+        class="SIDE absolute left-[-105%] w-[70%] h-full bg-black z-3 transition-all duration-400 ease-in-out lg:relative lg:left-0 lg:w-[25%]">
+
+        <ul class="relative w-[70%] pt-5 pl-5 lg:ml-15 lg:pt-1">
+
+            <li class="BACK absolute top-6 right-[-60px] p-2 bg-white rounded-full cursor-pointer lg:hidden">
+                <img src="img/back.svg" alt="back">
+            </li>
+
+            <li class="w-fit p-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/logo.svg" alt="logo">
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-fit pl-3 pr-5 py-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/home.svg" alt="home">
+                <span class="text-xl">Home</span>
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-fit pl-3 pr-5 py-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/search1.svg" alt="search">
+                <span class="text-xl">Explore</span>
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-fit pl-3 pr-5 py-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/bell.svg" alt="bell">
+                <span class="text-xl">Notifications</span>
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-fit pl-3 pr-5 py-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/message.svg" alt="message">
+                <span class="text-xl">Messages</span>
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-fit pl-3 pr-5 py-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/grok1.svg" alt="grok">
+                <span class="text-xl">Grok</span>
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-fit pl-3 pr-5 py-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/profile.svg" alt="profile">
+                <span class="text-xl">Profile</span>
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-fit pl-3 pr-5 py-3 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                <img src="img/more.svg" alt="more">
+                <span class="text-xl">More</span>
+            </li>
+
+            <li
+                class="flex justify-center items-center gap-4 w-full mt-2 pl-3 pr-5 py-3 bg-white rounded-full cursor-pointer">
+                <span class="text-lg font-semibold text-black">Post</span>
+            </li>
+
+        </ul>
+
+
+
+
+
+
+
+
+        <div
+            class="flex justify-between items-center w-[90%] mt-20 ml-3 px-3 py-2 rounded-full cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818] lg:w-[80%] lg:mt-14 lg:ml-15">
+
+            <div class="flex items-center space-x-2.5">
+
+                <img class="w-[40px] h-[40px] rounded-full" src="users/p.jpeg" alt="user">
+
+                <div class="text-[15px]">
+                    <p>Harry</p>
+                    <p class="text-[#6E7378]">@harry95</p>
+                </div>
+
+            </div>
+
+            <p class="text-[15px]">•••</p>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="relative w-full h-full overflow-y-scroll border-x-[1px] border-x-[#4f5050] lg:w-[45%]">
+
+        <div class="flex flex-col sticky top-0 w-full opacity-80 bg-black border-b-[1px] border-b-[#4f5050]">
+
+            <div class="flex justify-between items-center w-full p-3 lg:hidden">
+
+                <div class="w-[88px]"><img class="SHOW w-[35px] h-[35px] rounded-full cursor-pointer" src="users/p.jpeg"
+                        alt="user"></div>
+
+                <img class="w-[30px]" src="img/logo.svg" alt="logo">
+
+                <div class="h-fit px-3 border-[1px] text-sm font-semibold rounded-full cursor-pointer">Upgrade</div>
+
+            </div>
+
+            <div class="flex">
+                <div
+                    class="flex justify-center w-1/2 text-center tex-[15px] font-semibold cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                    <p class="h-full py-3 border-b-4 border-b-[#1D9BF0]">For you</p>
+                </div>
+
+                <div
+                    class="flex justify-center w-1/2 text-center tex-[15px] font-semibold cursor-pointer transition duration-200 ease-in-out hover:bg-[#181818]">
+                    <p class="h-full py-3">Following</p>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div class="flex px-4 pt-4 border-b-[1px] border-b-[#4f5050]">
+
+            <img class="w-[40px] h-[40px] rounded-full" src="users/p.jpeg" alt="user">
+
+            <div class="w-full">
+
+                <div class="pt-1.5 pl-3 text-xl border-b-[1px] border-b-[#4f5050]">
+
+                    <input class="outline-0" type="text" placeholder="What is happening?!">
+
+                    <div
+                        class="flex gap-1 w-fit my-4 px-2.5 py-0.5 text-sm font-semibold text-[#1D9BF0] rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer">
+                        <img src="img/globe.svg" alt="globe">
+                        <span>Everyone can reply</span>
+                    </div>
+
+                </div>
+
+                <div class="flex justify-between py-2">
+
+                    <div class="flex items-center">
+
+                        <img class="h-[36px] p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer"
+                            src="img/media.svg" alt="media">
+
+                        <img class="h-[36px] p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer"
+                            src="img/gif.svg" alt="gif">
+
+                        <img class="h-[36px] p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer"
+                            src="img/grok2.svg" alt="grok">
+
+                        <img class="h-[36px] p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer"
+                            src="img/poll.svg" alt="poll">
+
+                        <img class="h-[36px] p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer"
+                            src="img/emoji.svg" alt="emoji">
+
+                        <img class="h-[36px] p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer"
+                            src="img/schedule.svg" alt="schedule">
+
+                        <img class="h-[36px] p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] cursor-pointer"
+                            src="img/pin.svg" alt="location">
+
+                    </div>
+
+                    <span class="px-4 py-1.5 bg-white rounded-full font-semibold text-black cursor-pointer">
+                        Post
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div
+            class="p-4 text-center border-b-[1px] border-b-[#4f5050] text-[#1D9BF0] cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+            Show 105 posts
+        </div>
+
+
+
+
+
+
+
+
+        <div
+            class="flex gap-2 px-3 pt-3 border-b-[1px] border-b-[#4f5050] transition duration-200 ease-in-out hover:bg-[#080808] cursor-pointer">
+
+            <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/u1.jpeg" alt="user">
+
+            <div class="w-full">
+
+                <div class="flex justify-between items-center">
+
+                    <div class="flex">
+                        <span class="transition duration-200 ease-in-out text-sm font-semibold hover:underline">Alex
+                            Turner</span>
+                        <img class="h-[18px] pl-0.5 pr-1" src="img/tick.svg" alt="tick">
+                        <span class="text-sm text-[#6E7378]">@TechAlex · Feb 16</span>
+                    </div>
+
+
+                    <span
+                        class="px-2.5 py-2 rounded-full text-sm text-[#6E7378] transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+
+                </div>
+
+
+
+
+                <div class="text-[15px]">
+                    Exploring how AI can improve productivity today. Can't believe how quickly things are evolving. #AI
+                    #Tech
+                </div>
+
+
+                <div class="p-2">
+                    <img class="w-full rounded-2xl" src="posts/p1.jpg" alt="pic">
+                </div>
+
+                <div class="flex justify-between pt-1 pb-2">
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z" />
+                            </g>
+                        </svg>
+
+                        5K
+                    </div>
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#00BA7C] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#071A14] group-hover:fill-[#00BA7C]">
+                            <g>
+                                <path
+                                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        12K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#F4177D] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#200914] group-hover:fill-[#F4177D]">
+                            <g>
+                                <path
+                                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        62K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        15M
+                    </div>
+
+
+
+
+
+                    <div class="flex items-center w-fit">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z">
+                                </path>
+                            </g>
+                        </svg>
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z">
+                                </path>>
+                            </g>
+                        </svg>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div
+            class="flex gap-2 px-3 pt-3 border-b-[1px] border-b-[#4f5050] transition duration-200 ease-in-out hover:bg-[#080808] cursor-pointer">
+
+            <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/u2.jpeg" alt="user">
+
+            <div class="w-full">
+
+                <div class="flex justify-between items-center">
+
+                    <div class="flex">
+                        <span class="transition duration-200 ease-in-out text-sm font-semibold hover:underline">Sarah
+                            Lee</span>
+                        <img class="h-[18px] pl-0.5 pr-1" src="img/tick.svg" alt="tick">
+                        <span class="text-sm text-[#6E7378]">@Wanderlust_Sarah · Sept 23</span>
+                    </div>
+
+
+                    <span
+                        class="px-2.5 py-2 rounded-full text-sm text-[#6E7378] transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+
+                </div>
+
+
+
+
+                <div class="text-[15px]">
+                    Planning a trip to Italy this summer! It's been on my bucket list for years, and I'm so excited to
+                    finally experience the culture, food, and historic sites. From Rome to Florence, every corner seems
+                    like a perfect picture. #Wanderlust #TravelGoals
+                </div>
+
+                <div class="flex justify-between pt-1 pb-2">
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z" />
+                            </g>
+                        </svg>
+
+                        14K
+                    </div>
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#00BA7C] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#071A14] group-hover:fill-[#00BA7C]">
+                            <g>
+                                <path
+                                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        6K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#F4177D] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#200914] group-hover:fill-[#F4177D]">
+                            <g>
+                                <path
+                                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        23K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        8M
+                    </div>
+
+
+
+
+
+                    <div class="flex items-center w-fit">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z">
+                                </path>
+                            </g>
+                        </svg>
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z">
+                                </path>>
+                            </g>
+                        </svg>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div
+            class="flex gap-2 px-3 pt-3 border-b-[1px] border-b-[#4f5050] transition duration-200 ease-in-out hover:bg-[#080808] cursor-pointer">
+
+            <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/u3.jpeg" alt="user">
+
+            <div class="w-full">
+
+                <div class="flex justify-between items-center">
+
+                    <div class="flex">
+                        <span class="transition duration-200 ease-in-out text-sm font-semibold hover:underline">Ben
+                            Richards</span>
+                        <img class="h-[18px] pl-0.5 pr-1" src="img/tick.svg" alt="tick">
+                        <span class="text-sm text-[#6E7378]">@BenEatsItAll · Jan 07</span>
+                    </div>
+
+
+                    <span
+                        class="px-2.5 py-2 rounded-full text-sm text-[#6E7378] transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+
+                </div>
+
+
+
+
+                <div class="text-[15px]">
+                    Tried a new vegan burger place today, and it was surprisingly delicious. Highly recommend the BBQ
+                    mushroom burger! #VeganEats #Foodie
+                </div>
+
+
+                <div class="p-2">
+                    <img class="w-full rounded-2xl" src="posts/p2.jpg" alt="pic">
+                </div>
+
+                <div class="flex justify-between pt-1 pb-2">
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z" />
+                            </g>
+                        </svg>
+
+                        78K
+                    </div>
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#00BA7C] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#071A14] group-hover:fill-[#00BA7C]">
+                            <g>
+                                <path
+                                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        55K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#F4177D] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#200914] group-hover:fill-[#F4177D]">
+                            <g>
+                                <path
+                                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        39K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        21M
+                    </div>
+
+
+
+
+
+                    <div class="flex items-center w-fit">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z">
+                                </path>
+                            </g>
+                        </svg>
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z">
+                                </path>>
+                            </g>
+                        </svg>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div
+            class="flex gap-2 px-3 pt-3 border-b-[1px] border-b-[#4f5050] transition duration-200 ease-in-out hover:bg-[#080808] cursor-pointer">
+
+            <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/u4.jpeg" alt="user">
+
+            <div class="w-full">
+
+                <div class="flex justify-between items-center">
+
+                    <div class="flex">
+                        <span class="transition duration-200 ease-in-out text-sm font-semibold hover:underline">Emily
+                            Parker</span>
+                        <img class="h-[18px] pl-0.5 pr-1" src="img/tick.svg" alt="tick">
+                        <span class="text-sm text-[#6E7378]">EmilyOnTheMove · Jun 14</span>
+                    </div>
+
+
+                    <span
+                        class="px-2.5 py-2 rounded-full text-sm text-[#6E7378] transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+
+                </div>
+
+
+
+
+                <div class="text-[15px]">
+                    Woke up early for a yoga session, and it feels so good to start the day with some peace and
+                    stretching. Ready to tackle whatever comes next! #MorningRoutine #FitnessJourney
+                </div>
+
+
+                <div class="p-2">
+                    <img class="w-full rounded-2xl" src="posts/p3.jpg" alt="pic">
+                </div>
+
+                <div class="flex justify-between pt-1 pb-2">
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z" />
+                            </g>
+                        </svg>
+
+                        33K
+                    </div>
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#00BA7C] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#071A14] group-hover:fill-[#00BA7C]">
+                            <g>
+                                <path
+                                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        18K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#F4177D] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#200914] group-hover:fill-[#F4177D]">
+                            <g>
+                                <path
+                                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        13K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        2M
+                    </div>
+
+
+
+
+
+                    <div class="flex items-center w-fit">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z">
+                                </path>
+                            </g>
+                        </svg>
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z">
+                                </path>>
+                            </g>
+                        </svg>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div
+            class="flex gap-2 px-3 pt-3 border-b-[1px] border-b-[#4f5050] transition duration-200 ease-in-out hover:bg-[#080808] cursor-pointer">
+
+            <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/u5.jpeg" alt="user">
+
+            <div class="w-full">
+
+                <div class="flex justify-between items-center">
+
+                    <div class="flex">
+                        <span class="transition duration-200 ease-in-out text-sm font-semibold hover:underline">Jake
+                            Williams</span>
+                        <img class="h-[18px] pl-0.5 pr-1" src="img/tick.svg" alt="tick">
+                        <span class="text-sm text-[#6E7378]">@JakeMindset · Mar 04</span>
+                    </div>
+
+
+                    <span
+                        class="px-2.5 py-2 rounded-full text-sm text-[#6E7378] transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+
+                </div>
+
+
+
+
+                <div class="text-[15px]">
+                    Some days are tougher than others, but remembering to be kind to myself has helped me push through.
+                    It's okay to take things one step at a time. #SelfCare #MentalHealthMatters
+                </div>
+
+                <div class="flex justify-between pt-1 pb-2">
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z" />
+                            </g>
+                        </svg>
+
+                        11K
+                    </div>
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#00BA7C] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#071A14] group-hover:fill-[#00BA7C]">
+                            <g>
+                                <path
+                                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        9K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#F4177D] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#200914] group-hover:fill-[#F4177D]">
+                            <g>
+                                <path
+                                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        27K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        4M
+                    </div>
+
+
+
+
+
+                    <div class="flex items-center w-fit">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z">
+                                </path>
+                            </g>
+                        </svg>
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z">
+                                </path>>
+                            </g>
+                        </svg>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div
+            class="flex gap-2 px-3 pt-3 border-b-[1px] border-b-[#4f5050] transition duration-200 ease-in-out hover:bg-[#080808] cursor-pointer">
+
+            <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/u6.jpeg" alt="user">
+
+            <div class="w-full">
+
+                <div class="flex justify-between items-center">
+
+                    <div class="flex">
+                        <span class="transition duration-200 ease-in-out text-sm font-semibold hover:underline">Olivia
+                            Moore</span>
+                        <img class="h-[18px] pl-0.5 pr-1" src="img/tick.svg" alt="tick">
+                        <span class="text-sm text-[#6E7378]">@OliviaReads · Nov 12</span>
+                    </div>
+
+
+                    <span
+                        class="px-2.5 py-2 rounded-full text-sm text-[#6E7378] transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+
+                </div>
+
+
+
+
+                <div class="text-[15px]">
+                    Just finished 'Where the Crawdads Sing' and wow, what a story. The writing is absolutely beautiful,
+                    and the mix of mystery and nature is captivating. Highly recommend! #BookRecommendation #Reading
+                </div>
+
+
+                <div class="flex justify-between pt-1 pb-2">
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z" />
+                            </g>
+                        </svg>
+
+                        66K
+                    </div>
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#00BA7C] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#071A14] group-hover:fill-[#00BA7C]">
+                            <g>
+                                <path
+                                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        42K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#F4177D] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#200914] group-hover:fill-[#F4177D]">
+                            <g>
+                                <path
+                                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        122K
+                    </div>
+
+
+
+
+
+
+                    <div
+                        class="flex items-center w-fit transition duration-200 ease-in-out text-sm hover:text-[#1D9BF0] group">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out group-hover:bg-[#0A171F] group-hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z">
+                                </path>
+                            </g>
+                        </svg>
+
+                        34M
+                    </div>
+
+
+
+
+
+                    <div class="flex items-center w-fit">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z">
+                                </path>
+                            </g>
+                        </svg>
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" fill="#6E7378"
+                            class="p-2 rounded-full transition duration-200 ease-in-out hover:bg-[#0A171F] hover:fill-[#1D9BF0]">
+                            <g>
+                                <path
+                                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z">
+                                </path>>
+                            </g>
+                        </svg>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="hidden lg:block relative space-y-4 w-[30%] h-full overflow-y-scroll pt-1.5 pl-8">
+
+        <div class="fixed top-0 w-[25%] pt-1 pb-2 bg-black z-3">
+            <div class="relative">
+                <input class="w-full px-10 py-2.5 border-[1px] border-[#4f5050] rounded-full text-[15px]" type="text"
+                    placeholder="Search">
+                <img class="absolute top-4 left-5" src="img/search2.svg" alt="search">
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+        <div class="space-y-2 w-[90%] mt-15 px-4 py-3 border-[1px] border-[#4f5050] rounded-2xl">
+            <h1 class="text-xl font-semibold">Subscribe to Premium</h1>
+
+            <p class="text-[15px]">Subscribe to unlock new features and if eligible, receive a share of revenue.</p>
+
+            <button
+                class="mt-1 px-5 py-2 bg-[#1D9BF0] rounded-full cursor-pointer text-[15px] font-semibold">Subscribe</button>
+        </div>
+
+
+
+
+
+
+
+
+        <div class="w-[90%] pt-3 border-[1px] border-[#4f5050] rounded-2xl">
+
+            <h1 class="px-4 pb-2 text-xl font-semibold">What's happening</h1>
+
+
+
+            <div class="flex gap-3 px-4 py-3 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+                <img class="w-[80px] h-[80px] object-cover rounded-xl"
+                    src="https://pbs.twimg.com/semantic_core_img/1875997496851263488/BLI4C75l?format=jpg&name=240x240"
+                    alt="artist">
+
+                <div class="flex flex-col">
+                    <span>Khloé in Wonder Land</span>
+                    <span class="text-sm text-[#6E7378]">LIVE</span>
+                </div>
+            </div>
+
+
+
+            <div class="flex flex-col px-4 py-2 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+                <div class="flex justify-between relative text-sm text-[#6E7378]">
+                    <span>Trending in India</span>
+                    <span
+                        class="absolute right-0 px-2.5 py-2 rounded-full text-sm transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+                </div>
+                <span>#Sikandar</span>
+                <span class="text-sm text-[#6E7378]">3,597 posts</span>
+            </div>
+
+
+
+            <div class="flex flex-col px-4 py-2 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+                <div class="flex justify-between relative text-sm text-[#6E7378]">
+                    <span>Sports · Trending</span>
+                    <span
+                        class="absolute right-0 px-2.5 py-2 rounded-full text-sm transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+                </div>
+                <span>Manchester United</span>
+                <span class="text-sm text-[#6E7378]">219K posts</span>
+            </div>
+
+
+
+            <div class="flex flex-col px-4 py-2 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+                <div class="flex justify-between relative text-sm text-[#6E7378]">
+                    <span>Entertainment · Trending</span>
+                    <span
+                        class="absolute right-0 px-2.5 py-2 rounded-full text-sm transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+                </div>
+                <span>#JioHotStarUnderSalaarControl</span>
+                <span class="text-sm text-[#6E7378]">32K posts</span>
+            </div>
+
+
+
+            <div class="flex flex-col px-4 py-2 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+                <div class="flex justify-between relative text-sm text-[#6E7378]">
+                    <span>Sports · Trending</span>
+                    <span
+                        class="absolute right-0 px-2.5 py-2 rounded-full text-sm transition duration-200 ease-in-out hover:bg-[#0A171F] hover:text-[#1D9BF0]">•••</span>
+                </div>
+                <span>Onana</span>
+                <span class="text-sm text-[#6E7378]">5,006 posts</span>
+            </div>
+
+
+
+            <div
+                class="flex flex-col p-4 rounded-b-2xl cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+                <span class="text-[#1D9BF0] text-[15px]">Show more</span>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div class="w-[90%] pt-3 border-[1px] border-[#4f5050] rounded-2xl">
+
+            <h1 class="px-4 pb-2 text-xl font-semibold">Who to follow</h1>
+
+
+
+            <div
+                class="flex justify-between items-center px-4 py-3 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+
+                <div class="flex gap-2">
+                    <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/modi.jpeg" alt="user">
+
+                    <div class="flex flex-col">
+                        <span class="transition duration-200 ease-in-out font-semibold hover:underline">PMO India</span>
+                        <span class="text-sm text-[#6E7378]">@PMOIndia</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-1 rounded-full bg-white text-[15px] font-semibold text-[#080808]">Follow</div>
+
+            </div>
+
+
+
+            <div
+                class="flex justify-between items-center px-4 py-3 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+
+                <div class="flex gap-3">
+                    <img class="w-[40px] h-[40px] object-cover rounded-lg" src="users/playstation.jpeg" alt="user">
+
+                    <div class="flex flex-col">
+                        <span
+                            class="transition duration-200 ease-in-out font-semibold hover:underline">PlayStation</span>
+                        <span class="text-sm text-[#6E7378]">@PlayStation</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-1 rounded-full bg-white text-[15px] font-semibold text-[#080808]">Follow</div>
+
+            </div>
+
+
+
+            <div
+                class="flex justify-between items-center px-4 py-3 cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+
+                <div class="flex gap-2">
+                    <img class="w-[40px] h-[40px] object-cover rounded-full" src="users/ronaldo.jpeg" alt="user">
+
+                    <div class="flex flex-col">
+                        <span class="transition duration-200 ease-in-out font-semibold hover:underline">Cristiano
+                            Ronaldo</span>
+                        <span class="text-sm text-[#6E7378]">@CR7</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-1 rounded-full bg-white text-[15px] font-semibold text-[#080808]">Follow</div>
+
+            </div>
+
+
+
+            <div
+                class="flex flex-col p-4 rounded-b-2xl cursor-pointer transition duration-200 ease-in-out hover:bg-[#080808]">
+                <span class="text-[#1D9BF0] text-[15px]">Show more</span>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <div class="w-[90%] space-x-3 mb-20 px-4 text-[13px] text-[#6E7378]">
+            <span class="cursor-pointer hover:underline">Terms of Service</span>
+            <span class="cursor-pointer hover:underline">Privacy Policy</span>
+            <span class="cursor-pointer hover:underline">Cookie Policy</span>
+            <span class="cursor-pointer hover:underline">Accessibility</span>
+            <span class="cursor-pointer hover:underline">Ads info</span>
+            <span class="cursor-pointer hover:underline">More...</span>
+            <span>© 2025 X Corp.</span>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        let btn = document.querySelector('.SHOW');
+        btn.addEventListener('click', () => {
+            let side = document.querySelector('.SIDE');
+            side.style.left = '0';
+        });
+
+        let bck = document.querySelector('.BACK');
+        bck.addEventListener('click', () => {
+            let side = document.querySelector('.SIDE');
+            side.style.left = '-105%';
+        });
+
+    </script>
+
+</body>
+
+</html>

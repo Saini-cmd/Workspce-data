@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trying Grid</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(4, 200px);
+            grid-template-areas: "hd hd hd hd hd"
+                                 "sd mn mn mn mn"
+                                 "sd mn mn mn mn"
+                                 "sd ft ft ft ft";
+        }
+
+        .top {
+            grid-area: hd;
+            background-color: yellow;
+        }
+
+        .side {
+            grid-area: sd;
+            background-color: cyan;
+        }
+
+        .main {
+            grid-area: mn;
+            background-color: blue;
+        }
+
+        .last {
+            grid-area: ft;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="top"></div>
+    <div class="side"></div>
+    <div class="main"></div>
+    <div class="last"></div>
+</body>
+</html>

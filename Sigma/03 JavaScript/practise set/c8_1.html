@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button class="btn">Button 1</button>
+    <button class="btn">Button 2</button>
+    <button class="btn">Button 3</button>
+    <button class="btn">Button 4</button>
+
+    <script>
+
+        let list = document.querySelectorAll('button');
+
+        for (const btn of list) {
+            btn.addEventListener('click', () => {
+                alert(`${btn.innerHTML} was clicked !!`);
+            });
+        }
+
+    </script>
+</body>
+
+</html>

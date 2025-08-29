@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables in CSS</title>
+
+    <style>
+        :root {
+            --c1: red;
+            --c2: blue;
+            --defp: 10px;
+            --defm: 20px 
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .nav {
+            background-color: var(--c1);
+        }
+
+        .box {
+            background-color: var(--c2);
+        }
+
+        ul {
+            display: flex;
+        }
+
+        ul li {
+            --poke: green;
+
+            list-style: none;
+            border: 2px solid var(--poke);
+            padding: var(--defp);
+            margin: var(--defm);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>Contact</li>
+            <li>About</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem consequuntur tenetur unde neque rerum sint eius quo magni, et vero fugiat delectus corporis sapiente soluta possimus vitae, inventore, veniam quisquam illum esse quam cum obcaecati iusto non. Veniam blanditiis aspernatur nisi dolore a quam error, voluptas vel dignissimos rem cumque.
+    </div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .tray {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+            width: 500px;
+            border: 2px solid black;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid black;
+            width: 300px;
+            height: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="tray">Container Start</div>
+
+    <div class="rpl"></div>
+
+    <script>
+
+        let tray = document.querySelector('.tray');
+
+        let d1 = document.createElement('div');
+        d1.className = 'box';
+        d1.innerHTML = `Inserted using 'append'`;
+        tray.append(d1);
+
+        let d2 = document.createElement('div');
+        d2.className = 'box';
+        d2.innerHTML = `Inserted using 'prepend'`;
+        tray.prepend(d2);
+
+        let d3 = document.createElement('div');
+        d3.className = 'box';
+        d3.innerHTML = `Inserted using 'before'`;
+        tray.before(d3);
+
+        let d4 = document.createElement('div');
+        d4.className = 'box';
+        d4.innerHTML = `Inserted using 'after'`;
+        tray.after(d4);
+
+        let rpl = document.querySelector('.rpl');
+
+        let d5 = document.createElement('div');
+        d5.className = 'box';
+        d5.innerHTML = `Inserted using 'replaceWith'`;
+        rpl.replaceWith(d5);
+
+    </script>
+
+</body>
+
+</html>

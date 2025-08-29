@@ -1,0 +1,8 @@
+
+I need help documenting my code as I am learning web development. The goal is to add comments that explain the code in simple, easy-to-understand English, keeping them clear. The comments should focus on helping me REVISE and understand the code, so clarity and easy descriptions are IMPORTANT. REVISION is key.
+
+I will provide the code and the topic of the code, which will be your main focus. The comments and theory will revolve around them. The output should be the same SINGLE code with comments added according to the guidelines. Everything must be added within the code.
+
+The code may include multiple mini concepts, and each one should be separated by EIGHT EMPTY LINES. For each concept in the code, please provide a brief theoretical explanation above the code, using the heading "Theory" and MULTI-LINE COMMENTS written above each concept to separate the theory from the code itself. The comments for explaining the lines and workings of the code should be INLINE COMMENTS, brief and easy to understand. Use comments according to the language's syntax.
+
+For every mini concept, provide detailed and clear explanations in the comments. Comments must be added in places that are relevant to the provided topics.

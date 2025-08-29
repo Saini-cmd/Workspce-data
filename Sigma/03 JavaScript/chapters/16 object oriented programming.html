@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object oriented programming</title>
+</head>
+
+<body>
+
+    <script>
+
+        // Theory: Prototype and JS object
+        // In JavaScript, every object has a prototype. The prototype is an object 
+        // that is associated with every function and object in JavaScript. 
+        // The prototype object itself has properties and methods that can be inherited 
+        // by other objects.
+
+        let obj = { a: 'name', b: 'age' };  // Create an object with properties 'a' and 'b'
+        console.log(obj);  // Log the object to the console
+        console.log('Prototype of', obj, 'is :', obj.__proto__);  // Log the prototype of the object
+
+        // Theory: JS Objects and Prototypes
+        // We define an object 'animal' with properties and methods (eats and runs).
+        // The object 'rabbit' inherits from 'animal' via its prototype.
+
+        let animal = {
+            eats: 'eating',  // Property of the animal object
+            runs: () => { console.log('running'); }  // Method of the animal object
+        };
+
+        let rabbit = { jumps: 'jumping' };  // Create a rabbit object with the property 'jumps'
+        rabbit.__proto__ = animal;  // Set the prototype of rabbit to be animal, so rabbit can access animal's properties
+
+        console.log(rabbit);  // Log the rabbit object
+        console.log('Prototype of', rabbit, 'is :', rabbit.__proto__);  // Log the prototype of the rabbit
+        console.log(rabbit.jumps);  // Access and log the 'jumps' property of rabbit
+        console.log(rabbit.eats);  // Access and log the inherited 'eats' property from animal
+        rabbit.runs();  // Call the inherited 'runs' method from animal
+
+        console.log(' ');  // Add space between code blocks
+
+
+
+
+
+
+
+
+        // Theory: Class and Object Concept
+        // A class in JavaScript is a blueprint for creating objects. 
+        // It defines properties and methods that the objects created from the class will have.
+
+        class Student {
+            constructor(nm, ag, mrk) {  // Constructor to initialize properties
+                this.name = nm;  // Set the 'name' property
+                this.age = ag;  // Set the 'age' property
+                this.marks = mrk;  // Set the 'marks' property
+                console.log('Student created !!');  // Log when the student is created
+            }
+
+            introduce() {  // Method to introduce the student
+                console.log(`Hello my name is ${this.name}`);
+            }
+
+            avg() {  // Method to calculate the average marks
+                let sum = this.marks.reduce((x, y) => {  // Use reduce to calculate the sum of marks
+                    return x + y;  // Add the marks
+                });
+                let ans = sum / this.marks.length;  // Calculate the average
+                console.log(`Average marks : ${ans}`);  // Log the average marks
+            }
+
+            info() {  // Method to show the student's info
+                console.log(`Name : ${this.name}\nAge : ${this.age}\nMarks : ${this.marks}\n`);
+            }
+        }
+
+        let s1 = new Student('James', 23, [80, 88, 93]);  // Create a new Student object
+        s1.introduce();  // Call the introduce method
+        s1.info();  // Call the info method
+        s1.avg();  // Call the avg method to calculate average marks
+
+        console.log(' ');  // Add space between code blocks
+
+
+
+
+
+
+
+
+        // Theory: Class Inheritance
+        // Inheritance allows a class to inherit properties and methods from another class.
+        // The subclass (derived class) can extend the functionality of the parent class.
+
+        class Bird {
+            constructor(clr) {  // Constructor to initialize the bird's color
+                this.color = clr;
+            }
+
+            fly() {  // Method to make the bird fly
+                console.log('Bird is flying');
+            }
+
+            eat() {  // Method to make the bird eat
+                console.log('Bird eats');
+            }
+
+            speak() {  // Method to make the bird speak about its color
+                console.log(`My color is ${this.color}`);
+            }
+        }
+
+        class Parrot extends Bird {  // Parrot class inherits from Bird
+            constructor(clr, nm) {  // Constructor to initialize the parrot's color and name
+                super(clr);  // Call the parent constructor to initialize the color
+                this.name = nm;  // Set the name of the parrot
+            }
+
+            fly() {  // Method to override the fly method of Bird
+                console.log(`${this.color} parrot is flying`);
+            }
+
+            eat() {  // Method to override the eat method of Bird
+                console.log(`${this.name} eats pear`);
+            }
+
+            speak() {  // Method to override the speak method of Bird
+                super.speak();  // Call the parent method to speak about color
+                console.log(`My name is ${this.name}`);  // Add the parrot's name
+            }
+        }
+
+        let b = new Bird('green');  // Create a Bird object
+        b.fly();  // Call the fly method
+        b.eat();  // Call the eat method
+        b.speak();  // Call the speak method
+
+        let pr = new Parrot('blue', 'Tim');  // Create a Parrot object
+        pr.fly();  // Call the overridden fly method
+        pr.eat();  // Call the overridden eat method
+        pr.speak();  // Call the overridden speak method
+
+
+
+        // Theory: Method Overriding
+        // Method overriding occurs when a subclass provides a specific implementation 
+        // of a method that is already defined in its parent class.
+
+        // Example of method overriding is shown above in the Parrot class where 
+        // methods like 'fly', 'eat', and 'speak' are overridden to change their behavior.
+
+
+
+        // Theory: instanceof Operator
+        // The instanceof operator is used to check whether an object is an instance of a class or a subclass.
+
+        console.log(b instanceof Bird);  // Check if 'b' is an instance of Bird
+        console.log(b instanceof Parrot);  // Check if 'b' is an instance of Parrot
+        console.log(pr instanceof Bird);  // Check if 'pr' is an instance of Bird
+        console.log(pr instanceof Parrot);  // Check if 'pr' is an instance of Parrot
+
+        console.log(' ');  // Add space between code blocks
+
+
+
+
+
+
+
+
+        // Theory: Static Methods
+        // A static method belongs to the class itself, rather than to instances of the class.
+        // It is called on the class rather than on an instance of the class.
+
+        class Man {
+            constructor(rl) {  // Constructor to set the role
+                this.role = rl;
+            }
+
+            static tell1() {  // Static method
+                console.log(`I am a static method`);
+            }
+
+            tell2() {  // Instance method
+                console.log(`I am not a static method`);
+            }
+        }
+
+        let m = new Man('Teacher');  // Create an instance of the Man class
+        Man.tell1();  // Call the static method on the class
+        m.tell2();  // Call the instance method on the object
+
+        console.log(' ');  // Add space between code blocks
+
+
+
+
+
+
+
+
+        // Theory: Getters and Setters
+        // Getters and setters are special methods that allow you to define how properties 
+        // of an object are accessed and modified. Getters retrieve the value, 
+        // and setters modify the value.
+
+        class Employee {
+            constructor(nm, sal) {  // Constructor to initialize name and salary
+                this.name = nm;  // Set the name of the employee
+                this.salary = sal;  // Set the salary of the employee
+            }
+
+            get getName() {  // Getter for name
+                return this.name;
+            }
+
+            get getSal() {  // Getter for salary
+                return this.salary;
+            }
+
+            set setName(val) {  // Setter for name
+                this.name = val;  // Update the name
+                console.log('Name changed');  // Log that the name was changed
+            }
+
+            set setSal(val) {  // Setter for salary
+                this.salary = val;  // Update the salary
+                console.log('Salary changed');  // Log that the salary was changed
+            }
+        }
+
+        let emp = new Employee('Sam', 25000);  // Create an Employee object
+        console.log(`Name : ${emp.getName}`);  // Get and log the name using the getter
+        console.log(`Salary : ${emp.getSal}`);  // Get and log the salary using the getter
+
+        emp.setName = 'Ryan';  // Set a new name using the setter
+        emp.setSal = 18000;  // Set a new salary using the setter
+
+        console.log(`Name : ${emp.getName}`);  // Log the updated name
+        console.log(`Salary : ${emp.getSal}`);  // Log the updated salary
+
+    </script>
+
+</body>
+
+</html>

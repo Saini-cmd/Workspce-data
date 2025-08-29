@@ -1,0 +1,533 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --gray1: rgb(31, 41, 55);
+    --gray2: rgb(17, 24, 39);
+    --gray3: rgb(55, 65, 81);
+    --white1: white;
+    --white2: rgb(151, 160, 171);
+    --purple1: rgb(216, 180, 254);
+    --purple2: rgb(168, 85, 247);
+    --purple3: rgb(146, 49, 203);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", serif;
+}
+
+body {
+    position: relative;
+    background-color: var(--gray2);
+}
+
+
+
+
+
+
+
+
+
+
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 9;
+    width: 100vw;
+    height: max-content;
+    background-color: var(--gray1);
+    border-bottom: 1px solid black;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.8em;
+    border-bottom: 1px solid var(--white2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: var(--purple1);
+    font-size: 1.4em;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.right {
+    display: flex;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+}
+
+.name {
+    display: none;
+    color: var(--white1);
+    font-weight: 500;
+}
+
+.mainList li {
+    margin: 0 0.45em;
+    color: var(--white1);
+    font-weight: 500;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+li:hover {
+    border-bottom: 2px solid var(--purple3);
+}
+
+svg {
+    cursor: pointer;
+}
+
+.nav svg path {
+    fill: var(--white1);
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 5px;
+    width: 70px;
+    height: 35px;
+    font-size: 0.9em;
+    font-weight: 500;
+    color: var(--white1);
+    background-color: var(--purple2);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--purple3);
+}
+
+.courses {
+    display: flex;
+    justify-content: space-between;
+    padding: 1em 2em;
+}
+
+.courses svg path {
+    fill: var(--purple1);
+}
+
+.courses svg:hover path {
+    fill: var(--purple3);
+}
+
+.subList li {
+    margin: 0 1em;
+    color: var(--purple1);
+    font-weight: 600;
+}
+
+.name2 {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+.main {
+    display: flex;
+    padding: 0 5em;
+    color: var(--white1);
+}
+
+.txt {
+    margin: 4em 20px 0 0;
+    max-width: 40vw;
+}
+
+.main h1 {
+    margin: 5px 0;
+}
+
+.main h2 {
+    margin-bottom: 10px;
+}
+
+.main span {
+    color: var(--purple3);
+}
+
+.main p {
+    color: var(--white2);
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.lay {
+    display: flex;
+    gap: 1em;
+    margin: 2em 0;
+}
+
+.explore {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 110px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: var(--white1);
+    color: var(--gray1);
+    font-size: 0.8em;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.explore:hover {
+    background-color: var(--white2);
+}
+
+.myimg {
+    width: 60vw;
+    height: 400px;
+    background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1352&q=80z');
+    background-size: cover;
+    background-position: center;
+    clip-path: polygon(10% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+
+
+
+
+
+
+
+
+
+
+.catlog h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.8em 0;
+    color: var(--purple3);
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+.catlog .cardlist {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0 1.5em;
+}
+
+.card {
+    position: relative;
+    width: 28vw;
+    min-height: 90vh;
+    background-color: var(--gray1);
+    border-radius: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.card img {
+    max-width: 28vw;
+    border-radius: 20px 20px 0 0;
+}
+
+.card .dscp {
+    margin: 1em 1.5em;
+    color: var(--white2);
+    line-height: 1.4;
+}
+
+.card span {
+    font-size: 0.8em;
+}
+
+.card h4 {
+    margin: 8px 0 18px 0;
+    color: var(--white1);
+    font-size: 1.15em;
+    font-weight: 500;
+}
+
+.card .but {
+    position: absolute;
+    bottom: 20px;
+    padding: 0.8em 1.2em;
+    background-color: var(--purple3);
+    color: var(--white1);
+    font-size: 0.8em;
+    font-weight: 600;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.but:hover {
+    background-color: var(--purple2);
+}
+
+
+
+
+
+
+
+
+
+
+
+.review h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.8em 0;
+    color: var(--purple3);
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+.cmtlst {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 3em;
+}
+
+.cmnt {
+    padding: 2em 1.8em;
+    width: 45vw;
+    height: max-content;
+    border-radius: 5px;
+    color: var(--white1);
+    background-color: var(--gray3);
+}
+
+.cmnt svg {
+    fill: var(--white2);
+}
+
+.cmnt p {
+    padding: 15px 0;
+    line-height: 1.7;
+}
+
+.cmnt h4 {
+    margin: 8px 0 0 1em;
+    color: var(--white1);
+    font-size: 1.15em;
+    font-weight: 500;
+}
+
+.cmnt span {
+    margin-left: 20px;
+    color: var(--white2);
+    font-size: 0.9em;
+}
+
+
+
+
+
+
+
+
+
+
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 3em;
+    margin-top: 50px;
+    background-color: var(--gray1);
+}
+
+.foot .mark {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em 0;
+}
+
+.mark img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+}
+
+.mark span {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 15px;
+    color: var(--white1);
+    font-size: 1.3em;
+    font-weight: 500;
+    border-right: 1px solid var(--white1);
+}
+
+.mark p {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 15px;
+    color: var(--white2);
+    font-size: 0.9em;
+    font-weight: 500;
+    border-left: 1px solid var(--white1);
+}
+
+.foot .links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.links .app {
+    fill: var(--white1);
+}
+
+.links .app:hover {
+    fill: var(--purple2);
+}
+
+.insta {
+    stroke: var(--white1);
+}
+
+.insta:hover {
+    stroke: var(--purple2);
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 750px) {
+    .nav {
+        position: relative;
+        padding: 0 1.8em;
+    }
+
+    .right {
+        align-items: center;
+    }
+
+    .name {
+        display: flex;
+        padding: 1.8em 0.5em;
+    }
+
+    .mainList {
+        display: none;
+        position: absolute;
+        top: 95%;
+        left: 0;
+        z-index: 3;
+    }
+
+    .list:hover .mainList {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100vw;
+        border-top: 1px solid var(--white2);
+        background-color: var(--gray1);
+        cursor: pointer;
+    }
+
+    .mainList li {
+        margin: 0;
+        padding: 0.5em 0;
+        display: flex;
+        justify-content: center;
+        border-bottom: 1px solid var(--white2);
+    }
+
+    li:hover{
+        background-color: var(--gray2);
+    }
+
+    .courses {
+        align-items: center;
+        position: relative;
+        padding: 0 2em;
+    }
+
+    .name2 {
+        display: flex;
+        padding: 1em;
+    }
+
+    .subList {
+        display: none;
+        position: absolute;
+        top: 95%;
+        left: 0;
+        z-index: 3;
+    }
+
+    .list2:hover .subList {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100vw;
+        border-top: 1px solid var(--white2);
+        background-color: var(--gray1);
+        cursor: pointer;
+    }
+
+    .subList li {
+        margin: 0;
+        padding: 0.5em 0;
+        display: flex;
+        justify-content: center;
+        border-bottom: 1px solid var(--white2);
+    }
+
+    .txt {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        max-width: 100%;
+    }
+
+    .myimg {
+        display: none;
+    }
+}

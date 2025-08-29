@@ -1,0 +1,14 @@
+<!-- Theory: This is a small EJS template that loops through an array (info) passed from the server.
+ It uses the <% %> tags to insert JavaScript code for looping, and <%= %> to display dynamic values. -->
+
+
+
+<ul>
+    <!-- Theory: The for loop iterates over the array 'info' (passed from the app.js route), and for each element, it outputs the 'name' and 'age' properties inside an <li> tag. -->
+
+    <% for(let i=0; i < info.length; i++) { %>
+        <li> Name : <%= info[i].name %> | Age : <%= info[i].age %>
+        </li>
+        <% } %>
+
+</ul>

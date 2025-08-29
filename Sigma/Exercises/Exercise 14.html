@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacker's Terminal</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "VT323", serif;
+            font-size: 30px;
+            color: rgb(0, 255, 0);
+        }
+
+        body {
+            background-color: black;
+        }
+
+        div {
+            display: flex;
+        }
+
+        .box {
+            display: flex;
+            flex-direction: column;
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid black;
+        }
+
+        .dots {
+            overflow: hidden;
+            width: 0;
+        }
+
+        .move {
+            animation: grow 2s steps(3) infinite;
+        }
+
+        @keyframes grow {
+            0% {
+                width: 0;
+            }
+
+            33% {
+                width: 12px;
+            }
+
+            66% {
+                width: 24px;
+            }
+
+            100% {
+                width: 48px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box"></div>
+
+    <script>
+
+        let arr = ['>> Initializing Hacking',
+            '>> Reading your Files',
+            '>> Password files Detected',
+            '>> Sending all passwords and personal files to server',
+            '>> Cleaning up',
+            '>> Finished Hacking'];
+
+        let box = document.querySelector('.box');
+
+        async function addText(box, text) {
+
+            let prm = await new Promise((resolve) => {
+                let time = Math.floor((Math.random() * (7 - 1 + 1)) + 1) * 1000;
+
+                setTimeout(() => {
+                    box.insertAdjacentHTML('beforeend', `<div>${text}<div class="dots move">...</div></div>`);
+                    resolve();
+                }, time);
+            })
+
+            return prm;
+        }
+
+        async function add() {
+
+            for (let i = 0; i < arr.length; i++) {
+                if (i == 0) {
+                    let x = await addText(box, arr[i]);
+                }
+                else {
+                    let x = await addText(box, arr[i]);
+                    document.querySelectorAll('.dots')[i - 1].classList.remove('move');
+                }
+                if (i == arr.length - 1) {
+                    document.querySelectorAll('.dots')[i].classList.remove('move');
+                }
+            }
+        }
+
+        add()
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .parent {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            border: 2px solid black;
+        }
+
+        .child {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            background-color: khaki;
+            font-size: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="parent" id="par">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+    </div>
+
+    <script>
+
+        let tray = document.getElementById('par');
+
+        let a = tray.firstElementChild;
+        a.style.color = 'green';
+
+        let b = tray.lastElementChild;
+        b.style.color = 'green';
+        
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            height: 100vh;
+            background-color: rgb(100, 220, 100);
+        }
+
+        .tray {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 50px;
+            background-color: aliceblue;
+            border-radius: 20px;
+            box-shadow: 5px 5px 30px rgb(130, 130, 130);
+        }
+
+        .box {
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .email {
+            width: 350px;
+            height: 50px;
+            padding: 0 20px;
+            font-size: 20px;
+            border: 2px solid gray;
+        }
+
+        .txt {
+            position: absolute;
+            margin: 0 20px;
+            padding: 0 5px;
+            transition: all 0.3s ease;
+            background-color: transparent;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: gray;
+        }
+
+        .email:not(:placeholder-shown)+.txt,
+        .email:focus+.txt {
+            transform: translate(-10px, -27px);
+            background-color: aliceblue;
+            font-size: 12px;
+            color: black;
+        }
+
+        .email:focus {
+            border: 2px solid black;
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="tray">
+        <div class="box">
+            <input type="text" placeholder="" class="email">
+            <div class="txt">Name</div>
+        </div>
+
+        <div class="box">
+            <input type="text" placeholder="" class="email">
+            <div class="txt">Email Address</div>
+        </div>
+
+        <div class="box">
+            <input type="text" placeholder="" class="email">
+            <div class="txt">Phone No.</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

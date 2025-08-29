@@ -1,0 +1,55 @@
+/* 
+  THEORY ABOUT App.css:
+  - App.css is used for styling elements that are specific to the "App" component.
+  - This file contains component-level styles, which means it only affects the elements rendered inside the App component.
+  - Typically, App.css is for styling the UI within the App component and can be thought of as a "local" stylesheet for the component.
+  - Styles here are isolated to the App component and won't affect other parts of the application.
+*/
+
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

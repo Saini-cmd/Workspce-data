@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Favourite Bookmarks</h1>
+
+    <button>Add Bookmark</button>
+
+    <ul></ul>
+
+    <script>
+
+        let btn = document.querySelector('button');
+
+        let list = document.querySelector('ul');
+
+        btn.addEventListener('click', () => {
+            let site = prompt('Enter the URL of website');
+            let webname = prompt('Enter the name of website');
+            list.insertAdjacentHTML('beforeend', `<li><a href="${site}" target="_blank">${webname}</a></li>`);
+            alert('Bookmark added successfully !!');
+        });
+
+    </script>
+
+</body>
+
+</html>

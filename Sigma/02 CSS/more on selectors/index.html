@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on Selectors</title>
+
+    <style>
+        :root {
+            --xx: "After content stored in a CSS variable";
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .a::selection {
+            background-color: green;
+            color: peru;
+        }
+
+        ::selection {
+            background-color: black;
+            color: aqua;
+        }
+
+        input {
+            display: block;
+            font-family: 'Times New Roman', Times, serif;
+            padding: 20px;
+            font-size: 20px;
+            color: green;
+            background-color: antiquewhite;
+            border: none;
+            width: 80vw;
+            text-align: center;
+        }
+
+        input::placeholder {
+            color: red;
+            opacity: 1;
+        }
+
+        .A::after {
+            content: var(--xx);
+            color: purple;
+        }
+
+        .A::before {
+            content: "ABCDEFGHIJKLMNOPQRST";
+            color: purple;
+            background-color: rgb(252, 255, 61);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="A">
+        <div class="a">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam, rerum!</div>
+
+        <div class="b">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, cupiditate.</div>
+
+        <div class="c">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi, ut.</div>
+
+        <input type="text" placeholder="yolooooo">
+    </div>
+</body>
+</html>

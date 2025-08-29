@@ -1,0 +1,16 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 10px;
+    background-color: rgb(48, 48, 48);
+}
+
+button {
+    padding: 10px;
+    border-radius: 20px;
+    background-color: yellow;
+    font-size: 20px;
+}

@@ -1,0 +1,130 @@
+<!-- In an HTML document, sometimes it is difficult to walk the DOM using methods like 'nextElementSibling', 'firstElementChild', etc.
+These methods are useful when the HTML document is simple and has few elements only.
+
+But as the number of elements increase, we use methods like 'getElementById', 'getElementsbyClassName', 'querrySelector', etc to access the elements. -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Searching the DOM</title>
+
+    <style>
+        .tray {
+            width: max-content;
+            border: 2px solid black;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+            border: 2px solid blue;
+            background-color: khaki;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Defining some elements in the body of the HTML document -->
+    <div class="container" id="cnt">
+        <div class="box side">box 1</div>
+        <div class="box" id="mybox">box 2</div>
+        <div class="box">box 3</div>
+        <div class="box side app" id="pink">box 4</div>
+        <div class="box" name="last">box 5</div>
+    </div>
+
+    <script>
+
+        //Whenever a list of elements is returned by any method it is done in the form of an 'HTMLCollection' or a 'NodeList' which are different from JavaScript arrays.
+        //These can be traversed using the 'for-of' loop.
+
+
+
+        //Used to access element by using its unique Id.
+        let x = document.getElementById('mybox');
+        x.style.backgroundColor = 'cyan';
+
+        //Used to access several elements by using their Class Name.
+        //Here we use a 'for-of' loop to iterate over all the elements having that Class Name.
+        //This will give an 'HTMLCollection' of matching elements.
+        let y = document.getElementsByClassName('box');
+        for (let i of y) {
+            i.style.color = 'green';
+        }
+
+        //Used to access several elements by using their Tag Name.
+        //Here too we have to use a 'for-of' loop.
+        //This will give an 'HTMLCollection' of matching elements.
+        let z = document.getElementsByTagName('div');
+        for (let i of z) {
+            i.style.borderRadius = '60px';
+        }
+
+
+
+        //Now the below 2 methods are used to select the elements on the basis of their selectors
+        //The order of classes and id in the selector name does not matter.
+        //Only condition is that there must be no space in the selector name.
+
+        //Used to access several elements which match the given selector.
+        //Here too we have to use a 'for-of' loop.
+        //This will give a 'NodeList' of matching elements.
+        let a = document.querySelectorAll('.box.side');
+        for (let i of a) {
+            i.style.width = '200px';
+        }
+
+        //Used to access the first element which matches the given selector.
+        //It is equvalent of using 'a[0]' in above case along with the 'querySelectorAll' method.
+        let b = document.querySelector('.app.side');
+        b.style.backgroundColor = 'magenta';
+
+
+
+        //Used to access several elements by using their Name.
+        //Here too we have to use a 'for-of' loop.
+        //This will give a 'NodeList' of matching elements.
+        let c = document.getElementsByName('last');
+        for (let i of c) {
+            i.style.transform = 'rotate(90deg)';
+        }
+
+
+
+        //Here we create variables for 'body' and 'div.container'
+        let p = document.body;
+        let q = document.getElementById('cnt');
+
+        //Checking if an element contains a given element or not.
+        console.log(p.contains(q));            //Returns 'true'
+        console.log(q.contains(p));            //Returns 'false'
+
+
+
+        //Used to check if the given element's selector matches the given selector or not.
+        //Here too the order does not matter as was the case in 'querySelector'.
+        //This will give true regardless of the order of classes and id names.
+        console.log(b.matches('.app#pink.box'));
+
+        
+
+        //Used to access the closest ancestor of 'x' (incluing self) satisfying the given selector.
+        console.log(x.closest('.app'));         //Will give null
+        console.log(x.closest('div'));          //Will give 'x' itself
+        console.log(x.closest('.container'));   //Will give 'div.container'
+
+    </script>
+
+</body>
+
+</html>

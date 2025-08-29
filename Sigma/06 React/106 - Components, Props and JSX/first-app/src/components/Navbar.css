@@ -1,0 +1,42 @@
+.top {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 15px;
+    background-color: rgb(64, 64, 64);
+    color: white;
+}
+
+img {
+    width: 60px;
+    cursor: pointer;
+    animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+}
+
+li {
+    padding: 10px;
+    border-radius: 10px;
+    list-style: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+li:hover {
+    background-color: aliceblue;
+    color: black;
+}

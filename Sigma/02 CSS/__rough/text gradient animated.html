@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Gradient</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: black;
+        }
+
+        @property --ang {
+            syntax: "<angle>";
+            initial-value: 0deg;
+            inherits: false;
+        }
+
+        .gr {
+            width: 20rem;
+            height: max-content;
+            padding: 10px;
+            font-family: "Montserrat", serif;
+            background-image: conic-gradient(from var(--ang), blue, red, blue);
+            background-clip: text;
+            color: azure;
+        }
+
+        .gr:hover {
+            color: transparent;
+            animation: spin 3s linear infinite;
+        }
+
+        @keyframes spin {
+            from {
+                --ang: 0deg;
+            }
+
+            to {
+                --ang: 360deg;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gr">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Animi assumenda consequatur a officia accusamus impedit, autem saepe dolores error. Veritatis alias illum rem quos quaerat ut consequatur placeat ipsa soluta voluptates, dolor unde explicabo asperiores! Fugit totam distinctio ducimus numquam fugiat incidunt architecto, animi id necessitatibus nulla, officia fuga!
+    </div>
+</body>
+</html>

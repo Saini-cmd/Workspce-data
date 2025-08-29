@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faulty Calculator</title>
+</head>
+
+<body>
+    <script>
+
+        function FaultyCalculator(x, op, y, num) {
+            const fops = {
+                '+': '-',
+                '*': '+',
+                '-': '/',
+                '/': '**'
+            }
+
+            if (num < 0.1) {
+                let ans = eval(x + fops[op] + y);
+                alert(`Faulty Answer of ${x} ${op} ${y} = ${ans}\n`);
+            }
+            else {
+                let ans = eval(x + op + y);
+                alert(`Answer of ${x} ${op} ${y} = ${ans}\n`);
+            }
+        }
+
+        let n = Math.random();
+        let a = prompt('Enter first number');
+        let op = prompt('Enter operation');
+        let b = prompt('Enter second number');
+
+        FaultyCalculator(a, op, b, n);
+
+    </script>
+</body>
+
+</html>

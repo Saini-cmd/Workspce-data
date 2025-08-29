@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced javascript</title>
+</head>
+
+<body>
+
+    <script>
+
+        /***********************************************
+         * THEORY: IIFE (Immediately Invoked Function Expression)
+         * An IIFE is a function that is declared and executed immediately. 
+         * This pattern is often used to create a local scope, 
+         * so variables declared inside the function don't pollute the global scope.
+         ***********************************************/
+
+        // The main function is an async IIFE (Immediately Invoked Function Expression)
+        async function myFunc() {
+            // Returns a promise that resolves after 2 seconds with the message 'Working with IIFE'
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    resolve('Working with IIFE');
+                }, 2000);
+            });
+        }
+
+        // This is the IIFE execution that calls the async function
+        (async function main() {
+            let ans = await myFunc();  // Waits for myFunc to resolve
+            console.log(' ');           // Adds an empty line in the console for clarity
+            console.log(ans);           // Logs the result of the promise (i.e., 'Working with IIFE')
+        })();
+
+
+
+
+
+
+
+
+        /***********************************************
+         * THEORY: Spread Operator
+         * The spread operator (...) allows expanding or spreading elements of an iterable 
+         * (like an array or object) into individual elements or properties.
+         ***********************************************/
+
+        // Function that takes three arguments and logs the sum
+        function add(a, b, c) {
+            let sum = a + b + c;  // Adds the three numbers
+            console.log(`Addition of ${a}, ${b}, ${c} is : ${sum}`);  // Logs the sum in a readable format
+        }
+
+        let list = [5, 10, 15, 20, 25, 30];
+        add(...list);  // Using the spread operator to pass the values of 'list' as arguments to 'add'
+
+
+        let listobj = { ...list };  // Uses the spread operator to copy all elements of the array 'list' into a new object with indices as property names
+        console.log(listobj);  // Logs the new object containing the array elements
+
+        let myname = 'Elephant';
+        let strobj = { ...myname };  // Tries to spread a string, which results in each character being a property of the object with indices as property names
+        console.log(strobj);  // Logs an object where each letter of 'myname' is a key
+
+        let v1 = 'yes', v2 = 'no';
+        let v3 = { v1, v2 };  // Short syntax for creating an object with property names as variable names
+        console.log(v3);  // Logs the object with keys 'v1' and 'v2' and their respective values
+
+        console.log(' ');  // Adds an empty line in the console for clarity
+
+
+
+
+
+
+
+
+        /***********************************************
+         * THEORY: Destructuring
+         * Destructuring is a convenient way to extract multiple values from arrays or objects 
+         * into distinct variables in a single statement.
+         ***********************************************/
+
+        let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+        let [x, y] = arr;  // Destructures the first two elements of the array into variables 'x' and 'y'
+        console.log(x, 'and', y);  // Logs the values of 'x' and 'y' (1 and 2)
+
+        let [a, b, c, ...nums] = arr;  // Destructures the first three elements into 'a', 'b', and 'c', and the rest of the array into 'nums' using the spread operator
+        console.log(a, 'and', b, 'and', c, 'and', nums);  // Logs the first three elements and the rest as an array
+
+        let obj = { p: 10, q: 20, r: 30, s: 40, t: 50, u: 60 };
+
+        let { p, q, r, ...rest } = obj;  // Destructures 'p', 'q', and 'r' from the object, and collects the rest in 'rest'
+        console.log(p, 'and', q, 'and', r, 'and', rest);  // Logs the individual values and the remaining object properties as 'rest'
+
+        console.log(' ');  // Adds an empty line in the console for clarity
+
+
+
+
+
+
+
+
+        /***********************************************
+         * THEORY: Hoisting of 'var' and Functions
+         * In JavaScript, variables declared with 'var' and function declarations 
+         * are hoisted to the top of their scope, meaning they can be used before they are declared.
+         ***********************************************/
+
+        console.log(age);  // Logs 'undefined' due to hoisting (variable declared with 'var' is hoisted but not initialized yet)
+        show();  // Logs 'Age is undefined' because function declarations are hoisted with their entire body and age is not initialized yet
+
+        var age = 24;  // Variable declaration using 'var' (hoisted to the top)
+
+        function show() {
+            console.log('Age is ' + age);  // Logs 'Age is undefined' when the function is executed
+        };
+
+    </script>
+
+</body>
+
+</html>

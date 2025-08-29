@@ -1,0 +1,2 @@
+This is file2 and it uses sync
+This is a new line using sync append

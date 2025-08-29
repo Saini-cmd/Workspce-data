@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning ejs Template Engine</title>
+</head>
+
+<body>
+
+    <!-- Theory: EJS uses <%= %> to embed and render JavaScript expressions inside HTML. The following code dynamically injects the value of the 'text' variable passed from the server into the <h1> tag. -->
+
+    <h1>
+        <%=text %>
+    </h1>
+
+
+
+    <!-- Theory: The <%- %> tag is used to render raw HTML (unescaped). Here we include another EJS template ('list') and pass it data (info: arr). -->
+
+    <%- include('list', {info : arr}); %>
+
+</body>
+
+</html>

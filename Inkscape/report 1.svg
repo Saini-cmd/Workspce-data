@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   sodipodi:docname="report 1.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.80533109"
+     inkscape:cx="457.57578"
+     inkscape:cy="564.98502"
+     inkscape:window-width="1366"
+     inkscape:window-height="696"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="193.8764"
+       y="790.97903"
+       width="726.24206"
+       height="52.152463"
+       id="rect23" />
+    <rect
+       x="508.60903"
+       y="752.48554"
+       width="410.2677"
+       height="49.669013"
+       id="rect17" />
+    <rect
+       x="628.05375"
+       y="651.90579"
+       width="131.88215"
+       height="29.801408"
+       id="rect16" />
+    <marker
+       style="overflow:visible"
+       id="marker16"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="0.5"
+       markerHeight="0.5"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path16" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker15"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="0.5"
+       markerHeight="0.5"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path15" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="0.5"
+       markerHeight="0.5"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <linearGradient
+       id="linearGradient8"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ff0000;stop-opacity:1;"
+         offset="0"
+         id="stop8" />
+      <stop
+         style="stop-color:#10ff00;stop-opacity:1;"
+         offset="0.5"
+         id="stop10" />
+      <stop
+         style="stop-color:#2a00ff;stop-opacity:1;"
+         offset="1"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient7"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#15ff00;stop-opacity:1;"
+         offset="0"
+         id="stop6" />
+      <stop
+         style="stop-color:#e5e5e5;stop-opacity:1;"
+         offset="1"
+         id="stop7" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ff0000;stop-opacity:1;"
+         offset="0"
+         id="stop4" />
+      <stop
+         style="stop-color:#e5e5e5;stop-opacity:1;"
+         offset="1"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#2a00ff;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#e5e5e5;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="linearGradient2"
+       x1="47.966816"
+       y1="120.53319"
+       x2="107.96682"
+       y2="120.53319"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.49183681,0,0,0.48775524,12.949512,49.928338)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient7"
+       id="linearGradient3"
+       gradientUnits="userSpaceOnUse"
+       x1="47.966816"
+       y1="120.53319"
+       x2="107.96682"
+       y2="120.53319"
+       gradientTransform="matrix(0.49183681,0,0,0.48775518,62.887565,49.928345)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient4"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.49183681,0,0,0.48775518,112.82561,49.928351)"
+       x1="47.966816"
+       y1="120.53319"
+       x2="107.96682"
+       y2="120.53319" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient8"
+       id="linearGradient9"
+       x1="71.234514"
+       y1="163.72898"
+       x2="131.23451"
+       y2="163.72898"
+       gradientUnits="userSpaceOnUse" />
+    <rect
+       x="508.60903"
+       y="752.48554"
+       width="410.2677"
+       height="49.669013"
+       id="rect18" />
+    <rect
+       x="508.60903"
+       y="752.48554"
+       width="410.2677"
+       height="49.669013"
+       id="rect19" />
+    <rect
+       x="508.60903"
+       y="752.48554"
+       width="410.2677"
+       height="49.669013"
+       id="rect20" />
+    <rect
+       x="508.60903"
+       y="752.48554"
+       width="410.2677"
+       height="49.669013"
+       id="rect21" />
+    <rect
+       x="508.60903"
+       y="752.48554"
+       width="410.2677"
+       height="49.669013"
+       id="rect22" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g25"
+       transform="translate(3.7654866,-2.1425565)">
+      <rect
+         style="fill:url(#linearGradient3);stroke:#000000;stroke-width:0.489792;stroke-opacity:1"
+         id="rect2"
+         width="29.510208"
+         height="19.510208"
+         x="86.479408"
+         y="98.963936" />
+      <rect
+         style="fill:url(#linearGradient9);fill-opacity:1;stroke:#000000;stroke-width:0.755917;stroke-opacity:1"
+         id="rect7"
+         width="59.244083"
+         height="39.244083"
+         x="71.612473"
+         y="144.10693" />
+      <path
+         style="fill:#ba0000;fill-opacity:1;stroke:#000000;stroke-width:0.967067;stroke-opacity:1;marker-end:url(#marker15)"
+         d="m 101.23451,118.47414 v 23.97227"
+         id="path11" />
+      <path
+         style="fill:#ba0000;fill-opacity:1;stroke:#000000;stroke-width:0.988946;stroke-opacity:1;marker-end:url(#marker16)"
+         d="M 51.287459,118.47413 86.24295,143.53087"
+         id="path13" />
+      <path
+         style="fill:#ba0000;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1;marker-end:url(#Triangle)"
+         d="m 152.61152,117.81195 -34.93804,25.25483"
+         id="path14" />
+      <g
+         id="g23"
+         transform="translate(-4.2333335)">
+        <rect
+           style="fill:url(#linearGradient2);stroke:#000000;stroke-width:0.489791;stroke-opacity:1"
+           id="rect1"
+           width="29.51021"
+           height="19.510208"
+           x="36.541359"
+           y="98.963936" />
+        <text
+           xml:space="preserve"
+           transform="matrix(0.26458333,0,0,0.26458333,-103.85586,-107.30461)"
+           id="text17"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.6667px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect17);fill:#000000;fill-opacity:1;stroke:none;stroke-width:3.77953;stroke-opacity:1"><tspan
+             x="508.60938"
+             y="769.00198"
+             id="tspan1">Red Channel (R)</tspan></text>
+      </g>
+      <text
+         xml:space="preserve"
+         transform="matrix(0.26458333,0,0,0.26458333,-57.153539,-107.30461)"
+         id="text18"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.6667px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect18);fill:#000000;fill-opacity:1;stroke:none;stroke-width:3.77953;stroke-opacity:1"><tspan
+           x="508.60938"
+           y="769.00198"
+           id="tspan2">Green Channel (G)</tspan></text>
+      <g
+         id="g24"
+         transform="translate(4.2333335)">
+        <rect
+           style="fill:url(#linearGradient4);stroke:#000000;stroke-width:0.489792;stroke-opacity:1"
+           id="rect3"
+           width="29.510208"
+           height="19.510208"
+           x="136.41745"
+           y="98.963936" />
+        <text
+           xml:space="preserve"
+           transform="matrix(0.26458333,0,0,0.26458333,-4.6899745,-107.30461)"
+           id="text19"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.6667px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect19);fill:#000000;fill-opacity:1;stroke:none;stroke-width:3.77953;stroke-opacity:1"><tspan
+             x="508.60938"
+             y="769.00198"
+             id="tspan3">Blue Channel (B)</tspan></text>
+      </g>
+      <text
+         xml:space="preserve"
+         transform="matrix(0.26458333,0,0,0.26458333,-71.224448,-12.484511)"
+         id="text20"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.6667px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect20);fill:#000000;fill-opacity:1;stroke:none;stroke-width:3.77953;stroke-opacity:1"><tspan
+           x="508.60938"
+           y="769.00198"
+           id="tspan4">Combined Image = R + G + B</tspan></text>
+      <text
+         xml:space="preserve"
+         transform="matrix(0.26458333,0,0,0.26458333,-38.030403,-6.5707965)"
+         id="text22"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.3333px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect23);fill:#000000;fill-opacity:1;stroke:none;stroke-width:3.77953;stroke-opacity:1"><tspan
+           x="193.87695"
+           y="809.85349"
+           id="tspan5">Illustration of the Sum of Subspaces in the RGB Color Model.</tspan></text>
+    </g>
+  </g>
+</svg>

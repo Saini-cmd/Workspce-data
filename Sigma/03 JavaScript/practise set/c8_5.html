@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            height: 100vh;
+            background-color: rgb(30, 30, 30);
+        }
+
+        .bulb {
+            display: flex;
+            justify-content: center;
+            position: relative;
+            width: 250px;
+            height: 300px;
+        }
+
+        .cover {
+            position: absolute;
+            top: 30px;
+            width: 173px;
+            height: 173px;
+            border-radius: 50%;
+            background-color: rgb(30, 30, 30);
+            z-index: 2;
+        }
+
+        .glass {
+            position: absolute;
+            top: 30px;
+            width: 170px;
+            height: 170px;
+            border: 3px solid black;
+            border-radius: 50%;
+            background-color: transparent;
+            z-index: 3;
+        }
+
+        .holder {
+            position: absolute;
+            top: 150px;
+            width: 100px;
+            height: 120px;
+            background-color: rgb(100, 100, 100);
+            border: 3px solid black;
+            border-radius: 30px;
+            z-index: 1;
+        }
+
+        .on {
+            background-color: rgba(230, 250, 100);
+            box-shadow: -10px -10px 50px rgb(230, 250, 100, 0.6),
+                -10px 10px 50px rgb(230, 250, 100, 0.6),
+                10px -10px 50px rgb(230, 250, 100, 0.6),
+                10px 10px 50px rgb(230, 250, 100, 0.6);
+        }
+
+        .swch {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 40px;
+            background-color: rgb(120, 120, 120);
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="bulb">
+        <div class="cover"></div>
+        <div class="glass"></div>
+        <div class="holder"></div>
+    </div>
+
+    <button class="swch">Switch</button>
+
+    <script>
+        let btn = document.querySelector('.swch');
+
+        let blb = document.querySelector('.glass');
+
+        btn.addEventListener('click', () => {
+            blb.classList.toggle('on');
+        });
+
+    </script>
+
+
+</body>
+
+</html>

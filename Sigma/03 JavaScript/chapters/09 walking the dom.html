@@ -1,0 +1,107 @@
+<!-- In HTML document an element can have different types of child node. These nodes can be text node, comment node or element node.
+
+The text node is for the spaces and new lines inserted in an HTML document.
+The comment node is for the comments in an HTML document.
+The element node is for the HTML elements contained in the document like div, img, etc.
+
+For example : 
+
+                    <div class="parent">
+                        <div class="child"></div>
+                    </div>
+
+In above example, the children nodes of the 'parent' node will be :
+
+                    [ #text, div.child, #text ]
+
+The '#text' node is for the newline character inserted after opening tag of the 'parent' node.
+Then comes the HTML element, 'child' node.
+And lastly again a '#text' node for the newline character before the closing tag of 'parent' node.
+
+We can walk the DOM tree by using the 'document' object which is the part of DOM.
+
+We do not have to include the 'Window' object while accessing the DOM as 'Window' is a global variable and need not be specified.
+Its accessed by defaut when we interact with the DOM. -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walking the DOM</title>
+
+    <style>
+        .tray {
+            width: max-content;
+            border: 2px solid black;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+            border: 2px solid blue;
+            background-color: khaki;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Defining some elements in the body of the HTML document
+    These elements are the children of 'body' element and can be accessed using the DOM tree.
+    Even these 3 comments are the children of 'body' element. -->
+
+    <div class="tray">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+        <div class="box">box 4</div>
+        <div class="box">box 5</div>
+    </div>
+
+    <script>
+
+        //This is used to access the list of all the child nodes of an element. The text and comment nodes are included in the list too.
+        //This list is not a JavaScript array and js array methods wont work on it.
+        let bd = document.body.childNodes;
+        console.log(bd);
+
+        //This is used to access the first child that is an HTML element or is an element node. Here it is the 'div.tray' node.
+        let cont = document.body.firstElementChild;
+        console.log(cont);
+
+        //This will give us only those child nodes that are HTML elements, i.e. element nodes. 
+        console.log(cont.children);
+
+
+
+        //Accessing the third element node of 'div.tray' i.e. 'div.box' which is 'box 3'.
+        let bx = cont.children[2];
+
+        console.log(bx.previousSibling);          //Will give previous sibling node i.e. '#text'
+        console.log(bx.previousElementSibling);   //Will give previous sibling node that is an HTML element i.e. 'div.box' which is 'box 2'
+
+        console.log(bx.nextSibling);              //Will give next sibling node i.e. '#text'
+        console.log(bx.nextElementSibling);       //Will give next sibling node that is an HTML element i.e. 'div.box' which is 'box 4'
+
+        //Here both will give parent Node of the element i.e. 'div.tray'
+        console.log(bx.parentNode);
+        console.log(bx.parentElement);
+
+        //Above same concept works for the 'firstChild', 'firstElementChild', 'lastChild' and 'lastElementChild' as well.
+
+        //In this way we can access and manipulate the CSS properties of an element
+        bx.innerHTML = 'apple';
+        bx.style.color = 'green';
+
+    </script>
+</body>
+
+</html>

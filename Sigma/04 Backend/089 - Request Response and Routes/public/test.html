@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing Requests</title>
+</head>
+
+<body>
+
+    <!-- Displaying a message on the webpage for the user -->
+    Hey !! This is a testing page.
+
+    <script>
+
+        /*
+          Theory: Asynchronous Function and Fetch API
+          The `fetch()` function is a modern way of making HTTP requests from the browser. It returns a Promise, 
+          and the `async/await` syntax is used to handle these asynchronous operations in a more readable manner. 
+          In this script, we are using the Fetch API to send a `PUT` request to the root URL and log the response.
+        */
+
+        // Define an asynchronous function to test the PUT request
+        async function testRequest() {
+            // Make a PUT request to the root URL '/'
+            let a = await fetch('/', { method: 'POST' });
+
+            // Wait for the response to be converted into text
+            let b = await a.text();
+
+            // Log the response to the console for debugging or viewing results
+            console.log(b);
+        }
+
+        // Call the testRequest function to execute the test when the page loads
+        testRequest()
+
+    </script>
+</body>
+
+</html>

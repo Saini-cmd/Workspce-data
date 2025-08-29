@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        let arr = [45, 77, 23, 16, 65];
+        let flag = true;
+
+        while (flag) {
+            let num = prompt(`Enter number to insert in array [${arr}]`);
+            
+            if (num == 0) {
+                flag = false;
+                alert(`Cannot insert 0\nArray is [${arr}]`);
+            }
+            else {
+                arr.push(num);
+                alert(`Number inserted !\nArray is [${arr}]`);
+            }
+        }
+
+    </script>
+</body>
+
+</html>

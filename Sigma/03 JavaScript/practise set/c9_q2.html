@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        let prm1 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                console.log('This is frpm prm1 after 2 second');
+                resolve('prm1 completed');
+            }, 2000);
+        });
+
+        let prm2 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                console.log('This is frpm prm2 after 4 second');
+                resolve('prm2 completed');
+            }, 4000);
+        });
+
+        let prm3 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                console.log('This is frpm prm3 after 6 second');
+                resolve('prm3 completed');
+            }, 6000);
+        });
+
+        let prm4 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                console.log('This is frpm prm4 after 1 second');
+                reject('prm4 rejected');
+            }, 1000);
+        });
+
+        async function main() {
+            let ans1 = await Promise.all([prm1, prm2, prm3]);
+            console.log(ans1, 'This is Promise.all()');
+
+            let ans2 = await Promise.allSettled([prm1, prm2, prm3, prm4]);
+            console.log(ans2, 'This is Promise.allSettled()');
+
+            let ans3 = await Promise.race([prm1, prm2, prm3]);
+            console.log(ans3, 'This is Promise.race()');
+
+            let ans4 = await Promise.any([prm4, prm2, prm3]);
+            console.log(ans4, 'This is Promise.any()');
+
+        }
+
+        main();
+
+    </script>
+
+</body>
+
+</html>

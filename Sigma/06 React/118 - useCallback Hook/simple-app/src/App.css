@@ -1,0 +1,39 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(155, 255, 155);
+}
+
+.tray {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 18px;
+  background-color: aliceblue;
+  border-radius: 20px;
+}
+
+.box {
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: khaki;
+}
+
+.down {
+  display: flex;
+  gap: 40px;
+}
+
+.btn {
+  padding: 20px;
+  background-color: rgb(224, 115, 228);
+  border-radius: 20px;
+  cursor: pointer;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+        }
+
+        .aa {
+            height: 200px;
+            width: 800px;
+            border: 3px solid black;
+            margin: 10px;
+        }
+
+        .b{
+            background-color: cyan;
+            position: sticky;
+            top: 0px;
+        }
+
+        .c{
+            background-color: yellow;
+            
+        }
+
+        .d{
+            background-color: red;
+        }
+
+        .e{
+            background-color: green;
+        }
+
+        .par {
+            margin: 20px;
+            border: 5px solid blue;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <div class="par">
+        <div class="aa b"></div>
+        <div class="aa c"></div>
+        <div class="aa d"></div>
+        <div class="aa e"></div>
+    </div>
+</body>
+
+</html>

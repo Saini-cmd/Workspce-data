@@ -1,0 +1,42 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  width: 350px;
+  height: 250px;
+  background-color: rgb(43, 226, 113);
+  border: 3px solid #202020;
+  border-radius: 20px;
+}
+
+.box p {
+  width: 180px;
+  padding: 15px;
+  text-align: center;
+  font-size: 30px;
+  color: white;
+  background-color: #202020;
+  border: 3px solid white;
+  border-radius: 20px;
+}
+
+.btns {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  padding: 10px;
+  color: white;
+  font-size: 20px;
+  background-color: blue;
+  border-radius: 15px;
+  border: 3px solid white;
+  cursor: pointer;
+}

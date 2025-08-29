@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Filters</title>
+
+    <style>
+        img {
+            width: 500px;
+            /* filter: blur(0px) contrast(1) brightness(100%) sepia(0) invert(0) grayscale(0); */
+            filter: blur(5px);
+            transition: filter 1s ease;
+        }
+
+        img:hover {
+            filter: blur(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="https://media.istockphoto.com/id/2153348183/photo/eiffel-tower-with-bridge-over-river-in-paris-france.webp?s=1024x1024&w=is&k=20&c=0UrtxUZegpIL7uKKdVx3i_RtgPNMEIvzq-eXJvbC4GU=" alt="paris">
+    </div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border Animation</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: black;
+            font-family: "Montserrat", serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        .card {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            position: relative;
+            width: 20rem;
+            height: max-content;
+            padding: 2rem;
+            border-radius: 20px;
+            background-color: rgb(15, 14, 24);
+            color: azure;
+        }
+
+        @property --ang {
+            syntax: "<angle>";
+            initial-value: 0deg;
+            inherits: false;
+        }
+
+        .card::before,
+        .card::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            padding: 5px;
+            border-radius: 25px;
+            background-image: conic-gradient(from var(--ang), red, orange, yellow, green, blue, indigo, violet, red);
+            z-index: -1;
+            animation: spin 3s linear infinite;
+        }
+
+        .card::before {
+            filter: blur(2rem);
+            opacity: 0.5;
+        }
+
+        @keyframes spin {
+            from {
+                --ang: 0deg;
+            }
+
+            to {
+                --ang: 360deg;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Animate Borders</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda iusto adipisci libero sit. Sequi, autem
+            quas nemo eius dignissimos soluta iste temporibus eveniet adipisci facilis praesentium harum voluptatem
+            accusantium nobis, reiciendis illo aliquid rerum, at fuga. Dolorem libero quia doloremque cumque voluptate
+            earum harum, a accusantium, voluptates, repellendus saepe tenetur.</p>
+    </div>
+</body>
+
+</html>

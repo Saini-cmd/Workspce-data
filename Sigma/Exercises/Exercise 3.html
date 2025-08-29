@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(230, 240, 240);
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: rgb(255, 255, 255);
+            border: 2px solid gray;
+            border-radius: 20px;
+            padding: 10px;
+            margin: 40px;
+            width: 400px;
+            height: 500px;
+            box-shadow: 10px 10px 10px rgb(165, 165, 165);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        img {
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        .option {
+            display: flex;
+        }
+
+        .op {
+            border: 1px solid gray;
+            padding: 5px 15px;
+            border-radius: 30px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        h2 {
+            margin: 0px 10px;
+            font-family: "Montserrat", serif;
+        }
+
+        p {
+            margin: 20px 10px;
+            font-family: "Montserrat", serif;
+            color: rgb(50, 50, 50);
+            font-size: 18px;
+        }
+
+        footer {
+            display: flex;
+            justify-content: center;
+        }
+
+        .bt {
+            background-color: rgb(203, 226, 253);
+            border: none;
+            color: blue;
+            padding: 15px;
+            width: 30%;
+            position: relative;
+            top: -25px;
+            font-weight: 600;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+
+        <div>
+            <img src="https://c4.wallpaperflare.com/wallpaper/133/969/139/artwork-nature-landscape-fantasy-art-wallpaper-preview.jpg"
+                alt="Nature">
+        </div>
+
+        <div class="option">
+            <p class="op">Nature</p>
+            <p class="op">Lake</p>
+        </div>
+
+        <h2>
+            Mountain Serenity
+        </h2>
+
+        <div>
+            <p>The mountain air is crisp, with towering pines, crystal-clear streams, and breathtaking, peaceful vistas.
+            </p>
+        </div>
+
+        <footer>
+            <p class="op bt"><a href="hhtps://www.google.com">Read More</a></p>
+        </footer>
+
+    </div>
+</body>
+
+</html>

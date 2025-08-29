@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid in CSS</title>
+
+    <style>
+        /* here to make a grid child sticky, we can use align-self as start but this wont fill the element completely iin the grid cell
+
+        instead we can create a div child within the element we wish to make sticky and make that div child as sticky, this preserves the stretch nature of original element 
+        
+        look in q2 element and oo child element for example*/
+
+        * {
+            margin: 0;
+            padding: 0;
+            color: black;
+            font-size: 30px;
+        }
+
+        .par {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(6, 250px);
+
+            grid-template-areas: "po po po po po"
+                                 "si ma ma ma ma"
+                                 "si ma ma ma ma"
+                                 "si ma ma ma ma"
+                                 "si ma ma ma ma"
+                                 "si fo fo fo fo";
+        }
+
+        .q1 {
+            padding: 10px;
+            color: white;
+            background-color: blue;
+
+            grid-area: po;
+            
+        }
+
+        .q2 {
+            padding: 10px;
+            color: white;
+            background-color: yellow;
+
+            grid-area: si;
+        }
+
+        .q3 {
+            padding: 10px;
+            color: white;
+            background-color: cyan;
+
+            grid-area: ma;
+        }
+
+        .q4 {
+            padding: 10px;
+            color: white;
+            background-color: purple;
+
+            grid-area: fo;
+        }
+
+        .oo{
+            position: sticky;
+            top: 0;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="par">
+        <div class="q1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore, facilis!</div>
+        <div class="q2">
+            <div class="oo">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore, facilis!</div>
+        </div>
+        <div class="q3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore, facilis!</div>
+        <div class="q4">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore, facilis!</div>
+    </div>
+</body>
+</html>

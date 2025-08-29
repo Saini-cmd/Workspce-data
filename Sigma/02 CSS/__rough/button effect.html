@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Hover Effect</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0b0d10;
+        }
+
+        div:hover {
+            z-index: 0;
+            box-shadow: 50px 0px 100px #008cff8e, -50px 0px 100px #e100ff8a;
+        }
+
+        div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 1000px;
+            border: none;
+            width: 200px;
+            height: 50px;
+            background-color: #161a20;
+            color: azure;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 20px;
+            position: relative;
+            cursor: pointer;
+        }
+
+        div::after {
+            content: "";
+            position: absolute;
+            width: 102%;
+            height: 108%;
+            border-radius: 1000px;
+            background-image: linear-gradient(to bottom right, #008cff, #e100ff);
+            z-index: -1;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div>YOLO</div>
+</body>
+</html>
+

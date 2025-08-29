@@ -1,0 +1,11 @@
+.card {
+    width: 200px;
+    height: 180px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: blue;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    text-align: center;
+}

@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(to bottom, #180161, #FB773C);
+    background-repeat: no-repeat;
+}
+
+h1 {
+    font-family: "Montserrat", serif;
+    color: burlywood;
+    font-size: 15vh;
+    width: 80vw;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    font-family: "Montserrat", serif;
+    color: burlywood;
+    font-size: 8vh;
+    padding: 10px;
+}
+
+table {
+    width: 80vw;
+}
+
+th {
+    font-family: "Montserrat", serif;
+    color: burlywood;
+    background-color: #180161;
+    border: 2px solid #180161;
+    font-size: 3vh;
+    padding: 10px;
+    text-align: center;
+}
+
+td {
+    font-family: "Montserrat", serif;
+    color: burlywood;
+    background-color: #4F1787;
+    border: 2px solid #180161;
+    font-size: 3vh;
+    padding: 10px;
+    text-align: center;
+}
+
+.abc {
+    width: 300px;
+}
+
+main {
+    width: 80vw;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+footer {
+    width: 80vw;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+p {
+    color: burlywood;
+    font-family: "Montserrat", serif;
+    font-size: 20px;
+}
+
+img {
+    border-radius: 10px;
+    height: 40vh;
+}
+
+.pic {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pic img {
+    height: 80vh;
+}
+
+.pic2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+a {
+    color: cyan;
+}
+
+a:hover {
+    color: yellow;
+}
+
+.front {
+    transition: transform 0.3s ease-in-out;
+}
+
+.front:hover {
+    transform: scale(1.3);
+}

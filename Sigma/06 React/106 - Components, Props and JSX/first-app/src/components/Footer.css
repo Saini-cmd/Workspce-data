@@ -1,0 +1,11 @@
+.foot {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(64, 64, 64);
+    color: white;
+}

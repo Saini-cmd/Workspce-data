@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error handling</title>
+</head>
+
+<body>
+
+    <script>
+
+        // Theory:
+        // This section demonstrates how to create and throw custom errors using `throw new Error()`.
+        // Throwing errors is a way to handle unexpected situations or inputs in your code.
+        // The custom error message can be displayed or logged to help understand what went wrong.
+
+        // Prompt user to input a number between 0 and 9
+        let num = prompt('Enter a number from 0 to 9');
+
+        // Check if the entered number is valid (within the range 0-9)
+        if (num < 0 || num > 9) {
+            // If the input is invalid, throw a custom error with a message
+            throw new Error('Invalid number !!!');
+        }
+
+        console.log(' ');  // Empty line for clarity in the output.
+
+
+
+
+
+
+
+
+        // Theory:
+        // This section demonstrates using `try` and `catch` for error handling.
+        // `try` block contains code that might throw an error. 
+        // If an error is thrown, the `catch` block will handle it.
+
+        // Example where `y` is undefined, causing a ReferenceError.
+        try {
+            let x = 8;
+            alert(x + y);  // 'y' is not defined, will throw an error
+        }
+        catch (error) {
+            // Handle the error and display it in the console
+            console.log('Error occurred !!');
+
+            // Display the complete error object
+            console.log('COMPLETE ERROR :', error);
+
+            // Display the error's name (type of error)
+            console.log('ERROR NAME :', error.name);
+
+            // Display the error message (description)
+            console.log('ERROR MESSAGE:', error.message);
+
+            // Display the error stack (trace where the error occurred)
+            console.log('ERROR STACK:', error.stack);
+        }
+
+        console.log(' ');  // Empty line for clarity in the output.
+
+
+
+
+
+
+
+
+        // Theory:
+        // This section demonstrates handling errors for invalid input using `try` and `catch`.
+        // We are checking for user input and throwing a custom error if the input is invalid.
+        // Using `throw` allows us to create custom error messages.
+
+        // Try to prompt the user for two numbers and add them.
+        try {
+            let a = prompt('Enter number 1');
+            let b = prompt('Enter number 2');
+
+            // Check if the inputs are not numbers or are empty, and throw an error if invalid.
+            if (isNaN(a) || isNaN(b) || a == '' || b == '') {
+                throw new Error('You have entered invalid inputs !!');
+            }
+
+            // Convert the inputs to integers and calculate the sum.
+            let ans = parseInt(a) + parseInt(b);
+
+            // Display the sum of the two numbers.
+            alert('Sum is : ' + ans);
+        }
+        catch (error) {
+            // If there is an error, display the error message to the user.
+            alert(error.message);
+        }
+
+        console.log(' ');  // Empty line for clarity in the output.
+
+
+
+
+
+
+
+
+        // Theory:
+        // This section demonstrates the use of the `finally` block.
+        // The `finally` block is always executed, regardless of whether an error was thrown or not.
+        // This is useful for performing cleanup actions, such as closing files or clearing resources.
+
+        // `myfunc()` demonstrates using `try`, `catch`, and `finally` in a function.
+        function myfunc() {
+            try {
+                // Attempt to use the variable `age` which is not declared.
+                console.log(age);  // This will throw an error.
+                return true;  // If no error occurs, return `true`.
+            }
+            catch {
+                // If an error occurs, log 'ERROR !!' and return `false`.
+                console.log('ERROR !!');
+                return false;
+            }
+            finally {
+                // This block always runs, regardless of whether an error occurred.
+                // This block will be executed just before the function exits due to the `return` statement.
+                console.log('This line will be printed');
+            }
+            // The line below will not be printed because the function already exits with the `return` statement.
+            console.log('This line will not be printed');
+        }
+
+        // Call `myfunc()` and log the value returned (true or false).
+        let value = myfunc();
+        console.log('Value returned :', value);
+
+        console.log(' ');  // Empty line for clarity in the output.
+
+
+
+
+
+
+
+
+        // Theory:
+        // This section demonstrates how errors in asynchronous code (like `setTimeout`) are handled.
+        // The error thrown inside `setTimeout` cannot be caught by a synchronous `catch` block.
+        // To handle errors inside asynchronous functions, we need to use `try-catch` within the asynchronous callback.
+
+        // Simulate an asynchronous error by throwing an error inside a `setTimeout` function.
+        try {
+            setTimeout(() => {
+                // The error inside this callback will not be caught by the outer `catch` block.
+                throw new Error('This error was not caught by catch block');
+            }, 3000);  // This error will be thrown after 3 seconds.
+        }
+        catch {
+            // This block won't catch the error from the setTimeout.
+            console.log('Error occurred');
+        }
+
+        console.log('This line is after try-catch block');  // This line will execute normally.
+
+    </script>
+
+</body>
+
+</html>

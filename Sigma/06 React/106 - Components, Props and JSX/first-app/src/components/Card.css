@@ -1,0 +1,50 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 210px;
+    height: 250px;
+    padding: 15px;
+    background-color: aliceblue;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card span {
+    width: fit-content;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgb(128, 128, 128);
+    font-size: 30px;
+}
+
+.card p {
+    padding-top: 15px;
+    font-size: 18px;
+}
+
+.card .btn {
+    position: absolute;
+    width: 50px;
+    padding: 10px;
+    text-align: center;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.b1 {
+    bottom: 6%;
+    background-color: rgb(27, 133, 253);
+}
+
+.b2 {
+    bottom: 6%;
+    left: 40%;
+    background-color: rgb(40, 209, 25);
+}

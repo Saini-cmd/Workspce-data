@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* THIS FILE EXPLAINS THE Z-INDEX STACKING CONTEXT USED TO CREATE THE "GRADIENT HOVER BUTTON" */
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .par {
+            border: 5px solid black;
+            padding: 20px;
+            font-size: 20px;
+            position: absolute;
+            margin: 10px;
+
+            width: 50%;
+            height: 50%;
+        }
+
+        .chl {
+            border: 2px solid black;
+            padding: 20px;
+            font-size: 20px;
+            position: absolute;
+            margin: 10px;
+
+            width: 50%;
+            height: 50%;
+        }
+
+        #a {
+            top: 10px;
+            left: 10px;
+            background-color: aqua;
+            z-index: 1;
+        }
+
+        #b {
+            top: 10px;
+            left: 200px;
+            background-color: green;
+            z-index: 2;
+        }
+
+        #c {
+            top: 10px;
+            left: 400px;
+            background-color: yellow;
+            z-index: 3;
+        }
+
+        #ba {
+            top: 50px;
+            left: -100px;
+            background-color: red;
+            z-index: auto;
+        }
+
+        #bb {
+            top: 150px;
+            left: 50px;
+            background-color: blue;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="par" id="a">ELEMENT 1</div>
+
+    <div class="par" id="b">ELEMENT 2
+
+        <div class="chl" id="ba">CHILD 1</div>
+        <div class="chl" id="bb">CHILD 2</div>
+        
+    </div>
+
+    <div class="par" id="c">ELEMENT 3</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+  background-color: #FF2DF1;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 18px;
+}
+
+img {
+  margin-left: 15px;
+  width: 60px;
+  cursor: pointer;
+}
+
+ul {
+  display: flex;
+  gap: 15px;
+  height: 60px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  cursor: pointer;
+}
+
+li:hover {
+  background-color: #A5158C;
+  color: white;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+  padding: 15px;
+  background-color: #F6DC43;
+  cursor: pointer;
+}
+
+.cardlist {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 1100px;
+  height: 120px;
+  padding: 10px;
+  background-color: #F6DC43;
+  border-radius: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.04);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border: 3px solid #FF2DF1;
+  border-radius: 20px;
+}
+
+.card span {
+  color: #FF2DF1;
+  font-size: 18px;
+}

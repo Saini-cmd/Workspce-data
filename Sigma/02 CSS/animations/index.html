@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            width: 400px;
+            height: 400px;
+            background-color: yellow;
+            border: 2px solid black;
+            padding: 20px;
+        }
+
+        .item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+            color: white;
+            background-color: gray;
+            border: 2px solid black;
+            transform-origin: 0% 0%;
+
+            animation: myAnime 5s linear 3s 1 both;
+        }
+
+        @keyframes myAnime {
+            0% {
+                background-color: red;
+                transform: translate(0, 0);
+            }
+
+            25% {
+                background-color: green;
+                transform: translate(300px, 0);
+            }
+
+            50% {
+                background-color: black;
+                transform: translate(300px, 300px);
+            }
+
+            75% {
+                background-color: orange;
+                transform: translate(0, 300px);
+            }
+
+            100% {
+                transform: translate(0, 0);
+                background-color: blue;
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="item">Yolo</div>
+    </div>
+</body>
+
+</html>

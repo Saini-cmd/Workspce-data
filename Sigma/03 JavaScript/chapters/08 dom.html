@@ -1,0 +1,104 @@
+<!-- Every HTML page is made up of elements and thid page can be represented as tree where all the elements are nodes and there is a heirarchy.
+
+JavaScript can interact with this tree model to change, manipulate or modify the HTML page and its elements
+
+This tree based dipiction of an HTML page is called as 'DOM' or 'Document Object Model'
+
+So DOM is an object which js uses to interact with HTML page
+
+DOM is a part of the 'Window' object.
+
+Window is a global object which represents the browser window. All functions like displaying webpages, debugging, etc are done through this window object.
+Window object consists of DOM (Document Object Model) and BOM (Browser Object Model).
+
+The DOM is a programming interface for web documents, allowing scripts to dynamically access and update the content, structure, and style of web pages.
+
+The BOM represents the browser's environment and provides interaction with browser components such as the window, location, and navigator, enabling access to browser features beyond the document itself.
+
+Hence Window is a global object which contains both DOM and BOM. -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript DOM</title>
+
+    <style>
+        .high0 {
+            color: black;
+        }
+
+        .high1 {
+            background-color: blue;
+            color: white;
+        }
+
+        .high2 {
+            background-color: green;
+            color: magenta;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="head" class="high0">This is a Heading</h1>
+    <button id="btn1">Change Heading</button>
+    <button id="btn2">Change Color</button>
+    <button id="btn3">Remove Heading</button>
+    <button id="btn4">Add Paragraph</button>
+
+    <script>
+
+        // This will change the title of the HTML page
+        document.title = 'Title is updated';
+
+        //In this way we can create a variable handle for any element by using the 'getElementById()' function
+        const heading = document.getElementById('head');
+        const butn1 = document.getElementById('btn1');
+        const butn2 = document.getElementById('btn2');
+        const butn3 = document.getElementById('btn3');
+        const butn4 = document.getElementById('btn4');
+
+        let arr = [heading.innerHTML, 'Heading has changed']
+        let i = 1;
+
+        let stl = ['high0', 'high1', 'high2']
+        let j = 0;
+
+        //Here we add a button click function to change the text of heading when first button is clicked
+        butn1.addEventListener('click', function () {
+            heading.innerHTML = arr[i];
+            i = (i + 1) % 2;
+        });
+
+        //This changes the CSS class that is applied to heading element
+        //We store the names of all the classes in an array and change the class whenever button is clicked
+        butn2.addEventListener('click', function () {
+            heading.classList.replace(stl[j], stl[(j + 1) % 3]);
+            j = (j + 1) % 3;
+        });
+
+        //This is used to remove an element from the HTML page
+        butn3.addEventListener('click', function () {
+            document.getElementById('head').remove();
+        });
+
+        //This is used to add an element to the HTML page
+        butn4.addEventListener('click', function () {
+            let para = document.createElement('p');
+            para.innerHTML = 'Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto officia vero inventore unde voluptatibus quisquam, vitae labore rem! Facere illo, nulla veritatis illum fugit beatae odio consequuntur unde tempore sapiente debitis sed, temporibus natus. Maxime tempora, sint inventore possimus facilis aperiam molestias magni repudiandae voluptates quisquam autem officia cupiditate eius!';
+
+            document.body.insertBefore(para, heading);
+        });
+
+        //In this way we can dynamically change an HTML page using DOM manipulation. The JavaScript interacts with DOM model to carry out these operations
+
+    </script>
+</body>
+
+</html>

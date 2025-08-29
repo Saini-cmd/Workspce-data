@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callbacks and promises</title>
+</head>
+
+<body>
+
+    <div>Hello</div>
+
+    <script>
+
+        // Theory: Asynchronous JavaScript allows certain operations (e.g., timeouts, API calls) to run independently of the main execution flow.
+        //         This enables non-blocking behavior where the program can continue executing other instructions while waiting.
+        //         Here, we use setTimeout to simulate asynchronous behavior.
+
+        // Using setTimeout to simulate asynchronous code.
+        setTimeout(() => {
+            console.log('This is line 1');  // This will run after 500ms
+        }, 500);
+
+        console.log('This is line 2');  // This runs immediately (synchronously)
+
+        setTimeout(() => {
+            console.log('This is line 3');  // This will run after 800ms
+        }, 800);
+
+        console.log('This is line 4');  // This runs immediately (synchronously)
+
+
+
+
+
+
+
+
+        // Theory: Callbacks are functions that are passed as arguments to other functions and are executed at a later time.
+        //         They are often used in asynchronous operations to handle the result once the operation completes.
+
+        // Here we define a simple callback mechanism using functions.
+        let fn = (arg2) => {
+            console.log('I am callback 2. My argument is : ' + arg2);  // Logs the argument passed to it.
+        };
+
+        let callback = (arg1, cbk) => {
+            console.log('I am callback 1. My argument is : ' + arg1);  // Logs the first argument.
+            cbk('ball');  // Calls the second callback function with the argument 'ball'
+        }
+
+        let load = (src, cbk1, cbk2) => {
+            let sc = document.createElement('link');
+            sc.rel = "stylesheet";
+            sc.href = src;
+            sc.onload = cbk1('apple', cbk2);  // Calls cbk1 with 'apple' and cbk2 as arguments when the stylesheet is loaded.
+            document.head.append(sc);  // Appends the link to the document head.
+        }
+
+        load('try.css', callback, fn);  // Calls the load function with the defined callback functions and the source.
+
+
+
+
+
+
+
+
+        // Theory: Callback Hell refers to deeply nested callback functions, making the code harder to read and maintain.
+        //         This situation occurs when callbacks are placed inside other callbacks.
+        //         This is a common issue in asynchronous code before the introduction of Promises.
+
+        // Here we are nesting callbacks within each other, which is a classic example of callback hell.
+        function first(clbk) {
+            setTimeout(() => {
+                console.log('First function executed');
+                clbk();  // Executes the callback after 1 second
+            }, 1000);
+        }
+
+        function second(clbk) {
+            setTimeout(() => {
+                console.log('Second function executed');
+                clbk();  // Executes the callback after 1 second
+            }, 1000);
+        }
+
+        function third(clbk) {
+            setTimeout(() => {
+                console.log('Third function executed');
+                clbk();  // Executes the callback after 1 second
+            }, 1000);
+
+        }
+
+        first(() => {
+            second(() => {
+                third(() => {
+                    console.log('This is callback hell');  // Final message after all functions finish
+                });
+            });
+        });
+
+
+
+
+
+
+
+
+        // Theory: Error handling using callbacks involves passing an error argument to the callback function if something goes wrong.
+        //         This allows you to handle errors asynchronously, without blocking the execution of the program.
+        //         This is often called the "Node.js style callback" pattern.
+
+        // We handle errors and successful results using a callback that accepts two parameters (err, ans).
+        function result(err, ans) {
+            if (err) {
+                console.log(err, 'Number is :', ans);  // Logs the error and the result if an error occurred.
+            }
+            else if (ans) {
+                console.log('Number is :', ans);  // Logs the result if no error occurred.
+            }
+        }
+
+        function myfunc(result) {
+            let x = Math.random();  // Generates a random number.
+
+            if (x > 0.5) {
+                result('Error occured', x);  // Passes an error if the number is greater than 0.5.
+            }
+
+            else {
+                result(null, x);  // Passes the result if the number is less than or equal to 0.5.
+            }
+        }
+
+        myfunc((x, y) => { result(x, y) });  // Executes the result function with the arguments returned by myfunc.
+
+
+
+
+
+
+
+
+        // Theory: Promises are used to handle asynchronous operations more cleanly and avoid callback hell.
+        //         They represent the eventual completion (or failure) of an asynchronous operation and its resulting value.
+        //         Promises provide methods like .then() and .catch() to handle success and failure cases, respectively.
+
+        // Here, we use a Promise to check a random number and resolve or reject the promise.
+        function num() {
+            return new Promise((resolve, reject) => {
+                let x = Math.random();  // Generates a random number.
+                console.log(x);  // Logs the number.
+                if (x < 0.5) {
+                    resolve();  // Resolves the promise if the number is less than 0.5.
+                }
+                else {
+                    reject();  // Rejects the promise if the number is greater than or equal to 0.5.
+                }
+            });
+        }
+
+        num()
+            .then(() => { console.log('Yes number is small') })  // Logs success if the promise is resolved.
+            .catch(() => { console.log('No number is not small') });  // Logs failure if the promise is rejected.
+
+
+
+
+
+
+
+
+        // Theory: Promise chaining allows you to chain multiple promises together for sequential execution.
+        //         Each .then() method returns a new promise, allowing for a chain of asynchronous operations.
+
+        // Here, we chain multiple promises (inner, middle, outer) to be executed one after the other.
+        function inner() {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    resolve('INNER');  // Resolves after 1 second.
+                }, 1000);
+            });
+        }
+
+        function middle() {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    inner().then((result) => {
+                        console.log(result);  // Logs 'INNER' once the inner promise is resolved.
+                        resolve('MIDDLE');  // Resolves the middle promise.
+                    });
+                }, 1000);
+            });
+        }
+
+        function outer() {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    middle().then((result) => {
+                        console.log(result);  // Logs 'MIDDLE' once the middle promise is resolved.
+                        resolve('OUTER');  // Resolves the outer promise.
+                    });
+                }, 1000);
+            });
+        }
+
+        outer().then((result) => {
+            console.log(result);  // Logs 'OUTER' once the outer promise is resolved.
+            console.log('FINISHED');  // Logs 'FINISHED' when all promises are resolved.
+        });
+
+
+
+
+
+
+
+
+        // Theory: Promise API provides several methods to handle multiple promises at once.
+        //         - Promise.all: Resolves when all promises resolve.
+        //         - Promise.race: Resolves when the first promise resolves or rejects.
+        //         - Promise.any: Resolves when any of the promises resolves.
+
+        // Here, we create multiple promises and use Promise.all, Promise.race, and Promise.any to handle them.
+
+        let prm1 = new Promise((resolve, reject) => {
+            let x = Math.random();  // Generates a random number.
+            console.log(x);  // Logs the number.
+            if (x < 0.5) {
+                resolve('yes 1');  // Resolves if the number is less than 0.5.
+            }
+            else {
+                reject('no 1');  // Rejects if the number is greater than or equal to 0.5.
+            }
+        });
+
+        let prm2 = new Promise((resolve, reject) => {
+            let x = Math.random();  // Generates another random number.
+            console.log(x);  // Logs the number.
+            if (x < 0.5) {
+                resolve('yes 2');  // Resolves if the number is less than 0.5.
+            }
+            else {
+                reject('no 2');  // Rejects if the number is greater than or equal to 0.5.
+            }
+        });
+
+
+        let answer1 = Promise.all([prm1, prm2]);
+        answer1
+            .then((ans) => { console.log('All :', ans); })  // Logs the results if both promises resolve.
+            .catch((ans) => { console.log('All :', ans); })  // Logs the error if any promise rejects.
+
+
+        let answer2 = Promise.race([prm1, prm2]);
+        answer2
+            .then((ans) => { console.log('Race :', ans); })  // Logs the result of the first resolved promise.
+            .catch((ans) => { console.log('Race :', ans); })  // Logs the error if the first promise rejects.
+
+
+        let answer3 = Promise.any([prm1, prm2]);
+        answer3
+            .then((ans) => { console.log('Any :', ans); })  // Logs the result of the first resolved promise.
+            .catch((ans) => { console.log('Any :', ans); })  // Logs the error if none of the promises resolve.
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        let prm1 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                console.log('This is frpm prm1 after 2 second');
+                resolve('prm1 completed');
+            }, 2000);
+        });
+
+        let prm2 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                console.log('This is frpm prm2 after 4 second');
+                resolve('prm2 completed');
+            }, 4000);
+        });
+
+        let prm3 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                console.log('This is frpm prm3 after 6 second');
+                resolve('prm3 completed');
+            }, 6000);
+        });
+
+        async function main() {
+            let ans = await Promise.all([prm1,  prm2, prm3]);
+            console.log(ans, 'This is printed only after all promises are resolved');
+        }
+
+        main();
+
+    </script>
+
+</body>
+
+</html>

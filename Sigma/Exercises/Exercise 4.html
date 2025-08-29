@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+        :root {
+            --c1: rgb(40, 40, 60);
+            --c2: rgb(15, 15, 25);
+            --c3: rgb(80, 80, 100);
+            --c4: rgb(50, 50, 60);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            background-color: var(--c2);
+            padding: 40px;
+        }
+
+        .card {
+            width: 900px;
+            border-radius: 20px;
+            background-color: var(--c1);
+            font-family: 'Montserrat', Courier, monospace;
+            color: azure;
+        }
+
+        header {
+            border-radius: 20px 20px 0px 0px;
+            background-color: var(--c3);
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: space-evenly;
+            list-style: none;
+        }
+
+        li {
+            width: 25%;
+        }
+
+        button {
+            font-family: 'Montserrat', Courier, monospace;
+            font-size: 16px;
+            color: azure;
+            border: none;
+            background-color: var(--c4);
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+        }
+
+        button:hover {
+            background-color: rgb(80, 80, 100);
+            cursor: pointer;
+        }
+
+        main {
+            padding: 20px;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <header>
+            <h1>Lorem, ipsum dolor.</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><button>Home</button></li>
+                <li><button>Products</button></li>
+                <li><button>About</button></li>
+                <li><button>Contact</button></li>
+            </ul>
+        </nav>
+
+        <main>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sed consequatur quam asperiores reprehenderit
+            quasi voluptates quidem laboriosam eius suscipit. Molestiae quasi esse adipisci veniam eveniet ullam
+            repudiandae perferendis fugit cumque quaerat animi laborum suscipit, laboriosam sint. Quos sapiente
+            consequatur rem iusto eveniet ab a excepturi quod blanditiis corporis fugit, quibusdam, odio dolorum
+            consectetur officia odit repellat? Neque minima at sapiente? Officia eaque quas in voluptatem! Quibusdam
+            alias, doloremque voluptatibus quis et quod pariatur maiores nihil provident culpa quos unde. Nihil id
+            facere earum, nemo sunt dolore, fugit, animi nobis labore officiis accusamus expedita! Excepturi, distinctio
+            tenetur! Soluta placeat possimus atque!
+        </main>
+    </div>
+</body>
+
+</html>

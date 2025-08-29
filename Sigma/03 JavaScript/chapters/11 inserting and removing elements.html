@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inserting and removing elements</title>
+
+    <style>
+        .tray {
+            border: 2px solid black;
+        }
+
+        .box {
+            margin: 30px;
+            font-size: 30px;
+        }
+
+        .blue-style {
+            background-color: blue;
+        }
+
+        .font-class {
+            color: khaki;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="tray">
+        <div class="box">I am box 1 <span>Hello</span> </div>
+        <div class="box" id="b2">I am box 2</div>
+        <div class="box app">I am box 3</div>
+        <div class="box side">I am box 4</div>
+    </div>
+
+    <script>
+
+        let a = document.querySelector('.box');
+
+        console.log(a);               //This prints only the element.
+        console.dir(a);               //This prints the element as an object along with its properties.
+
+        console.log(a.tagName);      //This gives us the tag name of element. Only works for HTML elements.
+        console.log(a.nodeName);     //This also gives us the tag name, but it works for all types of nodes including text and comment nodes.
+
+        //Below 2 methods work for only element nodes.
+        console.log(a.innerHTML);    //Gives the HTML code present inside an element
+        console.log(a.outerHTML);    //Gives the HTML code of the element along with the HTML code present inside the element
+
+        a.innerHTML = 'Box 1 HTML updated';       //Used to update or change the 'innerHTML'.
+
+        console.log(a.innerText);       //Both will give the text that is present anywhere in the element
+        console.log(a.textContent);
+
+        //The 'hidden' attribute can be used to hide an element. It takes a boolean value.
+        console.log(a.hidden);         //Will print 'true' if element is hidden, otherwise 'false'.
+        a.hidden = true;               //This will make the element hidden.
+
+
+
+
+
+
+
+
+        let b = document.getElementById('b2');
+
+        console.log(b.hasAttribute('style'));       //Checks if the given attribute is applied to the element or not.
+
+        console.log(b.getAttribute('id'));         //Gives the value of the specified attribute.
+
+        b.setAttribute('style', 'color: magenta;');       //Used to set the attribute to a given value.
+
+        b.setAttribute('data-topic', 'talking about boxes');      //Used to create custom attributes. These custom attributes use 'data-' prefix followed by atrribute name and then its value.
+
+        console.log(b.dataset);        //Gives all the custom defined attributes along with their values.
+
+        b.removeAttribute('id');      //Removes the specified attribute.
+
+        console.log(b.attributes);          //Gives all the attributes applied to the element.
+
+        //The above methods will make changes that will be visible by inspecting the HTML of the elememt.
+
+
+
+
+
+
+
+
+        let x = document.createElement('div');        //In this way we create an HTML element.
+        x.className = 'box';                          //Here we add class to the element.
+        x.innerHTML = 'I am box 5 created by JavaScript';          //Now we define the inner HTML of the element.
+
+        let y = document.querySelector('.tray');
+
+        //Below methods are used to insert a single element in an HTML document.
+
+        y.append(x);      //Inserts 'x' inside 'y' at the last.
+        y.prepend(x);     //Inserts 'x' inside 'y' at the start.
+        y.after(x);       //Inserts 'x' outside 'y' at the last.
+        y.before(x);      //Inserts 'x' outside 'y' at the start. This will be applied only as it is defined at the end.
+
+
+
+        //The 'insertAdjacentHTML', 'insertAdjacentText', 'insertAdjacentElement' methods is used to insert HTML, text or element in an HTML document respectively.
+
+        y.insertAdjacentHTML('afterend', '<p>I am insertAdjacentHTML</p>');        //For HTML
+        y.insertAdjacentText('afterbegin', 'I am insertAdjacentText');             //For text
+
+        let w = document.createElement('p');
+        w.innerHTML = 'I am insertAdjacentElement';
+        y.insertAdjacentElement('beforeend', w);                                  //For element
+
+        // beforebegin     Inserts element outside, at the start.
+        // afterbegin      Inserts element inside, at the start.
+        // beforeend       Inserts element inside, at the end.
+        // afterend        Inserts element outside, at the end.
+
+
+
+        //The 'remove' method is used to remove a given element from the HTML document.
+
+        let z = document.querySelector('.app');
+        z.remove();       //This will remove 'box 3'.
+
+
+
+
+
+        let k = document.querySelector('.side');
+
+        console.log(k.className);           //This will give the complete class name of an element consisting of all the applied classes.
+
+        console.log(k.classList);          //This will give the list of all the classes applied on an element.
+
+        k.classList.add('blue-style');     //This is used to add a class into an element.
+        k.classList.add('font-class');
+
+        k.classList.remove('box');         //This is used to remove a class from an element.
+
+        k.classList.toggle('font-class');               //This will add the class if not present already, or it will remove the class if present already. It wil remove the class in this case.
+
+        console.log(k.classList.contains('side'));     //Checks if the given class is applied to the element or not.
+
+    </script>
+
+</body>
+
+</html>

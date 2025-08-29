@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My page</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Roboto Condensed", serif;
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            margin: 1.5rem;
+        }
+
+        .top img {
+            height: 20vh;
+        }
+
+        .top ul {
+            display: flex;
+            list-style: none;
+        }
+
+        .top li {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-size: 1.2rem;
+        }
+
+        .nav {
+            display: flex;
+        }
+
+        .ham {
+            display: none;
+        }
+
+        li:hover {
+            background-color: blue;
+        }
+
+        @media (max-width: 700px) {
+            .top ul {
+                display: none;
+            }
+
+            .nav {
+                position: relative;
+            }
+
+            .ham {
+                display: flex;
+            }
+
+            .nav:hover ul {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 115px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <img src="https://images.seeklogo.com/logo-png/23/1/grand-theft-auto-san-andreas-logo-png_seeklogo-232812.png?v=1958568564968511216"
+            alt="logo">
+
+        <div class="nav">
+            <div class="ham">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hamburger_icon.svg/170px-Hamburger_icon.svg.png"
+                    alt="menu">
+            </div>
+            <ul>
+                <li>Home</li>
+                <li>Products</li>
+                <li>About Us</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

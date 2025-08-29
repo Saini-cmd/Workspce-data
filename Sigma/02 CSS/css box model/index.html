@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS box model</title>
+
+
+    <style>
+        body {
+            background-color: darkslateblue;
+        }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            background-color: red;
+            border: 10px solid gold;
+            padding: 10px;
+        }
+
+        h1:hover {
+            background-color: red;
+            border: 0px solid gold;
+            border-radius: 20px;
+            padding: 10px;
+        }
+
+        .c1 {
+            background-color: green;
+            border: 10px solid cyan;
+            margin: 10px;
+            padding: 1px;
+        }
+
+        .c1:hover {
+            background-color: antiquewhite;
+            border: 5px solid cyan;
+            margin: 10px;
+            padding: 1px;
+        }
+
+
+        .c2 {
+            color: yellow;
+        }
+
+        .c3 {
+            color: blue;
+        }
+
+
+
+    </style>
+
+</head>
+
+<body>
+    <h1>Hello World</h1>
+
+    <div class="c1">
+        This is div 1
+    </div>
+
+    <div class="c1 c2">
+        This is div 2
+    </div>
+
+    <div class="c1 c3">
+        This is div 3
+    </div>
+
+    <img class="c1" height="200" src="img3.jpeg" alt="ferrari">
+</body>
+
+</html>

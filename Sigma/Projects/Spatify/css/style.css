@@ -1,0 +1,662 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", serif;
+    font-weight: 600;
+    color: rgb(180, 180, 180);
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 375px 1fr;
+    grid-template-rows: 50px 1fr 120px;
+    gap: 8px;
+    box-sizing: border-box;
+    padding: 8px;
+    height: 100vh;
+    background-color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    grid-column: 1/3;
+    grid-row: 1/2;
+    padding: 0 20px;
+}
+
+.home-search {
+    display: flex;
+    gap: 15px;
+}
+
+.menu {
+    display: none;
+}
+
+.home-search>img {
+    transform: scaleX(-1);
+    cursor: pointer;
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 10px 0 25px;
+    width: 90px;
+    border-radius: 50%;
+    background-color: rgb(18, 18, 18);
+    transition: all 0.1s;
+    cursor: pointer;
+}
+
+.home:hover {
+    transform: scale(1.1);
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.search img {
+    position: absolute;
+    left: 15px;
+}
+
+.search input {
+    display: flex;
+    border: 0;
+    outline: 0;
+    padding-left: 50px;
+    width: 400px;
+    height: 50px;
+    border-radius: 100px;
+    background-color: rgb(18, 18, 18);
+    font-size: 16px;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+}
+
+.btns a {
+    margin: 0 6px;
+    text-decoration: none;
+    transition: all 0.1s;
+    cursor: pointer;
+}
+
+.btns a:hover {
+    transform: scale(1.05);
+    color: white;
+}
+
+.btns p {
+    margin: 0 20px 0 10px;
+    height: 30px;
+    border: 1px solid rgb(180, 180, 180);
+}
+
+.close {
+    display: none;
+}
+
+.btns div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    font-size: 14px;
+    transition: all 0.1s;
+    cursor: pointer;
+}
+
+.btns div:hover {
+    transform: scale(1.05);
+}
+
+.btns .btn {
+    margin: 0;
+    width: 120px;
+    height: 50px;
+    border-radius: 200px;
+    background-color: white;
+    font-weight: bold;
+}
+
+.btns .btn a {
+    color: black;
+}
+
+.btns .btn:hover a {
+    font-size: 15px;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.left {
+    position: relative;
+    grid-column: 1/2;
+    grid-row: 2/4;
+    padding: 0 15px;
+    border-radius: 15px;
+    background-color: rgb(18, 18, 18);
+}
+
+.left h2 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0;
+    color: white;
+}
+
+.list {
+    overflow-y: auto;
+    padding: 8px;
+    box-sizing: border-box;
+    height: 82%;
+    border-radius: 10px;
+    background-color: black;
+}
+
+.list li {
+    display: flex;
+    align-items: center;
+    position: relative;
+    list-style: none;
+    margin-bottom: 8px;
+    padding: 10px;
+    height: 40px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background-color: rgb(10, 10, 10);
+    font-size: 13px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+li p {
+    margin: 0 10px;
+    width: 230px;
+}
+
+.list-play {
+    position: absolute;
+    bottom: -10px;
+    right: 10px;
+    opacity: 0;
+    transition: all 0.2s ease;
+}
+
+li:hover .list-play {
+    bottom: 15px;
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.right {
+    position: relative;
+    grid-column: 2/3;
+    grid-row: 2/3;
+    padding: 0 15px;
+    border-radius: 15px;
+    background-color: rgb(18, 18, 18);
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.head h2 {
+    margin: 20px 10px;
+    color: white;
+}
+
+.credit {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    height: 80px;
+    font-size: 13px;
+}
+
+.credit span {
+    color: #36d36d;
+}
+
+.credit a {
+    color: white;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    overflow-y: scroll;
+    box-sizing: border-box;
+    padding: 12px;
+    height: 315px;
+    border-radius: 15px;
+    background-color: rgb(10, 10, 10);
+}
+
+.card {
+    position: relative;
+    padding: 12px;
+    width: 150px;
+    height: 220px;
+    border-radius: 5px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card p {
+    margin: 8px 0 4px 0;
+    font-size: 15px;
+    font-weight: normal;
+    color: white;
+}
+
+.card span {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.card:hover {
+    background: linear-gradient(to top, rgb(36, 36, 36), transparent);
+}
+
+.card-play {
+    position: absolute;
+    right: 20px;
+    bottom: 60px;
+    width: 50px;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.card:hover .card-play {
+    bottom: 85px;
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.player {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1.3fr;
+    grid-template-rows: 1.3fr 1fr;
+    grid-column: 2/3;
+    grid-row: 3/4;
+    border-radius: 15px;
+    background: linear-gradient(to right, rgb(175, 40, 150), rgb(80, 155, 255));
+}
+
+.player img {
+    cursor: pointer;
+}
+
+.name {
+    display: flex;
+    align-items: center;
+    padding: 10px 0 0 20px;
+    width: 325px;
+    height: 55px;
+    color: white;
+    font-size: 15px;
+}
+
+.control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.vol {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.vol input {
+    width: 200px;
+    cursor: pointer;
+}
+
+.seek {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    grid-column: 1/4;
+}
+
+.seek p {
+    position: absolute;
+    top: -10px;
+    right: 30px;
+    color: white;
+}
+
+.seeker {
+    width: 95%;
+    height: 5px;
+    border-radius: 30px;
+    background-color: black;
+    cursor: pointer;
+}
+
+.complete {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 0%;
+    height: 100%;
+    border-radius: 30px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.circle {
+    position: absolute;
+    right: -7px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #36d36d;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 800px) {
+    * {
+        box-sizing: border-box;
+    }
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        width: 100vw;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .close {
+        display: block;
+    }
+
+
+
+
+
+    .top {
+        flex-direction: column;
+        position: relative;
+        padding: 0;
+    }
+
+    .home-search {
+        justify-content: space-between;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .home-search>img {
+        width: 40px;
+    }
+
+    .search input {
+        width: 250px;
+        height: 50px;
+    }
+
+    .btns {
+        align-items: center;
+        flex-wrap: wrap;
+        column-gap: 12px;
+        row-gap: 16px;
+        position: absolute;
+        top: -8px;
+        right: 105%;
+        padding: 20px;
+        width: 100vw;
+        background-color: rgb(10, 10, 10);
+        transition: all 0.3s;
+        z-index: 4;
+    }
+
+    .btns a {
+        font-size: 14px;
+    }
+
+    .btns p {
+        display: none;
+    }
+
+    .btns img {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+
+
+
+
+
+    .left {
+        position: absolute;
+        top: 0;
+        right: 100%;
+        padding: 10px;
+        width: inherit;
+        height: inherit;
+        border-radius: 0;
+        transition: all 0.3s;
+        z-index: 2;
+        background-color: rgb(10, 10, 10);
+    }
+
+    .left h2 {
+        margin: 0;
+        padding: 20px;
+    }
+
+    .left .close {
+        position: absolute;
+        right: 30px;
+    }
+
+    .list {
+        height: 52%;
+    }
+
+    .list li {
+        margin-bottom: 10px;
+        height: 60px;
+    }
+
+    li img {
+        margin: 0 8px;
+        height: 30px;
+    }
+
+    .links {
+        column-gap: 20px;
+        margin-left: 10px;
+    }
+
+
+
+
+
+    .right {
+        height: inherit;
+    }
+
+    .head {
+        flex-direction: column;
+    }
+
+    .head h2 {
+        margin: 20px 0;
+    }
+
+    .credit {
+        position: absolute;
+        bottom: 65px;
+        margin: 0 20px;
+        font-size: 15px;
+    }
+
+    .cards {
+        justify-content: space-evenly;
+        gap: 8px;
+    }
+
+    .card {
+        width: 140px;
+        height: 220px;
+    }
+
+    .card span {
+        font-size: 13px;
+    }
+
+
+
+
+
+    .player {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        position: absolute;
+        top: 64%;
+        right: 100%;
+        padding: 10px 10px 20px 10px;
+        width: 96%;
+        transition: all 0.3s;
+        z-index: 4;
+    }
+
+    .name {
+        font-size: 16px;
+    }
+
+    .control>img:nth-child(odd) {
+        height: 50px;
+    }
+
+    .control>img:nth-child(even) {
+        height: 70px;
+    }
+
+    .vol {
+        justify-content: flex-start;
+        margin-left: 10px;
+    }
+
+    .vol>img {
+        height: 35px;
+    }
+
+    .vol input {
+        width: 140px;
+    }
+
+    .seek {
+        margin-top: 10px;
+    }
+
+    .seek p {
+        top: -50px;
+        right: 5%;
+    }
+}

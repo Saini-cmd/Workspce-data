@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: linear-gradient(to bottom right, rgb(50, 240, 50), rgb(0, 70, 255));
+    font-family: "Poppins", sans-serif;
+}
+
+.box {
+    width: 50%;
+    height: 80%;
+    padding: 30px 40px 40px 40px;
+    background-color: white;
+    border-radius: 40px;
+}
+
+.top {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 35px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    width: 100%;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0px 10px 40px 10px;
+}
+
+.space {
+    width: 100%;
+    height: 45px;
+    padding-left: 15px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    background-color: transparent;
+    border: 1px solid rgb(100, 100, 100);
+    outline: none;
+    z-index: 3;
+    transition: all 0.3s ease;
+}
+
+.label {
+    position: absolute;
+    left: 30px;
+    font-size: 18px;
+    color: rgb(100, 100, 100);
+    transition: all 0.3s ease;
+}
+
+.mssg {
+    position: absolute;
+    top: 48px;
+    left: 15px;
+    width: 90%;
+    line-height: 15px;
+    font-size: 12px;
+    color: red;
+}
+
+.space:not(:placeholder-shown)+.label,
+.space:focus+.label {
+    transform: translate(-10px, -23px) scale(0.8);
+    padding: 5px;
+    color: rgb(0, 200, 30);
+    background-color: white;
+    z-index: 5;
+}
+
+.space:focus {
+    border: 2px solid rgb(0, 200, 30);
+}
+
+.space:not(:focus)+.label {
+    color: rgb(100, 100, 100);
+}
+
+.btn {
+    width: 300px;
+    height: 50px;
+    margin: auto;
+    background: linear-gradient(to bottom right, rgb(50, 240, 50), rgb(0, 70, 255));
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.txt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: fit-content;
+    margin: auto;
+    margin-top: 20px;
+    font-size: 18px;
+}
